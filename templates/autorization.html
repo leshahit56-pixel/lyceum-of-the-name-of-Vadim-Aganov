@@ -21,11 +21,15 @@
             <div class="mb-4">
                 <label class="field-label" for="email">Электронная почта</label>
                 <input type="email" id="email" name="email" placeholder="example@gmail.com"
-                       class="form-control {% if email_exists %}is-invalid{% endif %}"
+                       class="form-control {% if email_exists or mail_failed %}is-invalid{% endif %}"
                        value="{{ email if email else '' }}" required autofocus>
 
                 {% if email_exists %}
                     <div class="invalid-feedback">Эта почта не зарегистрирована!</div>
+                {% endif %}
+
+                {% if mail_failed %}
+                    <div class="invalid-feedback">Не получилось отправить письмо с кодом. Попробуйте через минуту.</div>
                 {% endif %}
             </div>
 
@@ -44,7 +48,7 @@
                     <label class="field-label" for="code">Код из письма</label>
                     <input id="code" name="verification_code" type="text" inputmode="numeric" autocomplete="one-time-code"
                            class="form-control code-input-styled {% if code_exists %}is-invalid{% endif %}"
-                           maxlength="6" placeholder="000000" required autofocus>
+                           maxlength="6" pattern="[0-9]{6}" placeholder="000000" required autofocus>
 
                     {% if code_exists %}
                         <div class="invalid-feedback">Неверный код</div>

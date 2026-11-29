@@ -24,12 +24,16 @@
             <div class="mb-4">
                 <label class="field-label" for="email">Электронная почта</label>
                 <input type="email" id="email" name="email"
-                       value="{{ session.get('email', '') }}"
-                       class="form-control {% if email_exists or info == 0 %}is-invalid{% endif %}"
+                       value="{{ session.get('pending_email', '') }}"
+                       class="form-control {% if email_exists or info == 0 or mail_failed %}is-invalid{% endif %}"
                        placeholder="example@gmail.com" required autofocus>
 
                 {% if email_exists %}
                     <div class="invalid-feedback">Эта почта уже зарегистрирована!</div>
+                {% endif %}
+
+                {% if mail_failed %}
+                    <div class="invalid-feedback">Не получилось отправить письмо с кодом. Попробуйте через минуту.</div>
                 {% endif %}
 
                 {% if info == 0 %}
@@ -66,7 +70,7 @@
                 <label class="field-label" for="code">Код из письма</label>
                 <input id="code" name="verification_code" type="text" inputmode="numeric" autocomplete="one-time-code"
                        class="form-control code-input-styled {% if code_cheker == 0 %}is-invalid{% endif %}"
-                       maxlength="6" placeholder="000000" required>
+                       maxlength="6" pattern="[0-9]{6}" placeholder="000000" required>
 
                 {% if code_cheker == 0 %}
                     <div class="invalid-feedback">Неверный код</div>

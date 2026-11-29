@@ -7,4 +7,4 @@ db/*.db
 static/uploads/*
 .venv
 venv
-README.md
+README.md.flask_secret

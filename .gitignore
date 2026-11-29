@@ -1,2 +1,5 @@
 .env
 old.py
+.flask_secret
+__pycache__/
+*.pyc

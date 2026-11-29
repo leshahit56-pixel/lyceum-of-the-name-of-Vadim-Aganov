@@ -114,6 +114,8 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/addon/edit/matchbrackets.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/addon/hint/show-hint.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/addon/hint/python-hint.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/addon/runmode/runmode.min.js"></script>
+<script src="{{ url_for('static', filename='js/ai_markdown.js') }}"></script>
 
 <script>
     // ---------- Глобальные переменные из URL ----------
@@ -214,15 +216,34 @@
         });
     });
 
+    // Любой текст от пользователя, нейросети или проверки вставляем только экранированным,
+    // иначе <script> или <img onerror> из сообщения выполнится в браузере.
+    function escapeHtml(value) {
+        return String(value ?? '')
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
+    }
+
+    // Ответы преподавателя-ИИ показываем с оформлением (жирный, списки, код с подсветкой),
+    // сообщения ученика — как есть. LivaMarkdown экранирует текст, так что это безопасно.
     function renderAiMessages() {
-        chatBody.innerHTML = aiMessages.map(msg =>
-            `<div class="chat-message ${msg.role === 'assistant' ? 'ai-message' : ''}"><span class="chat-time">${msg.time}</span> ${msg.text}</div>`
-        ).join('');
+        chatBody.innerHTML = aiMessages.map(msg => {
+            const isAi = msg.role === 'assistant';
+            const body = isAi
+                ? `<div class="md">${LivaMarkdown.render(msg.text)}</div>`
+                : `<span style="white-space:pre-wrap;">${escapeHtml(msg.text)}</span>`;
+            const who = isAi ? '<span class="chat-author">преподаватель</span>' : '';
+            return `<div class="chat-message ${isAi ? 'ai-message' : ''}"><span class="chat-time">${escapeHtml(msg.time)}</span>${who} ${body}</div>`;
+        }).join('');
+        LivaMarkdown.highlight(chatBody);
     }
 
     function renderCompilationMessages() {
         chatBody.innerHTML = compilationMessages.map(msg =>
-            `<div class="chat-message ${msg.kind ? 'v-' + msg.kind : ''}"><span class="chat-time">${msg.time}</span> <pre style="margin:0; white-space:pre-wrap;">${msg.text}</pre></div>`
+            `<div class="chat-message ${msg.kind ? 'v-' + msg.kind : ''}"><span class="chat-time">${escapeHtml(msg.time)}</span> <pre style="margin:0; white-space:pre-wrap;">${escapeHtml(msg.text)}</pre></div>`
         ).join('');
     }
 
@@ -277,10 +298,12 @@
                         link.setAttribute('data-status', 'failed');
                     }
                 });
-            } else if (result.verdict === 'ошибка компиляции' || result.verdict === 'ошибка выполнения') {
-                addMessageToChat('ВЕРДИКТ: ' + result.verdict + '\n\nОШИБКА\n' + result.error, false, 'user', 'bad');
+            } else if (result.verdict === 'ошибка компиляции' || result.verdict === 'ошибка выполнения' || result.verdict === 'превышено время выполнения') {
+                addMessageToChat('ВЕРДИКТ: ' + result.verdict + '\n\nТест №' + result.test_number + '\n\nОШИБКА\n' + result.error, false, 'user', 'bad');
             } else if (result.verdict === 'код не соответствует стандарту PEP8') {
                 addMessageToChat('ВЕРДИКТ: ' + result.verdict + '\n\nОШИБКИ СТИЛЯ\n' + result.PEP8, false, 'user', 'warn');
+            } else if (result.verdict) {
+                addMessageToChat('ВЕРДИКТ: ' + result.verdict + (result.error ? '\n\n' + result.error : ''), false, 'user', 'warn');
             }
 
         } catch (error) {
@@ -327,6 +350,14 @@
     }
 }
 
+    // Последний вердикт проверки (без служебного «Решение отправлено на проверку…»)
+    function lastCheckResult() {
+        for (let i = compilationMessages.length - 1; i >= 0; i--) {
+            if (compilationMessages[i].kind) return compilationMessages[i].text;
+        }
+        return '';
+    }
+
     // ---------- Отправка сообщения нейросети ----------
     async function sendMessage() {
         const text = chatInput.value.trim();
@@ -342,7 +373,11 @@
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify({
                         message: text,
-                        lesson_id: lessonId
+                        lesson_id: lessonId,
+                        // чтобы преподаватель-ИИ видел задачу, код и вердикт и подводил к ошибке
+                        task_order: taskOrder,
+                        code: editor.getValue(),
+                        last_check: lastCheckResult()
                     })
                 });
 

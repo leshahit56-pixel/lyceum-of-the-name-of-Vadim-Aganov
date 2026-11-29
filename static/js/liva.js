@@ -41,6 +41,90 @@
         if (input) input.click();
     });
 
+    // ---------- Подсказки к полям форм в стиле тетради ----------
+    // Вместо системного окошка «Заполните это поле» под полем появляется
+    // рукописная красная пометка, как у ошибок с сервера (.invalid-feedback).
+    function fieldLabel(input) {
+        const label = input.id && document.querySelector(`label[for="${input.id}"]`);
+        return label ? label.textContent.trim() : '';
+    }
+
+    function validationText(input) {
+        const v = input.validity;
+        const isCode = input.name === 'verification_code';
+
+        if (v.valueMissing) {
+            if (input.type === 'email') return 'Сначала впишите почту';
+            if (isCode) return 'Впишите код из письма';
+            if (input.type === 'file') return 'Сначала выберите картинку';
+            if (input.type === 'radio' || input.type === 'checkbox') return 'Выберите вариант';
+            const name = fieldLabel(input);
+            return name ? `Заполните поле «${name}»` : 'Это поле нужно заполнить';
+        }
+        if (v.typeMismatch && input.type === 'email') return 'Не похоже на почту — нужен адрес вида name@mail.ru';
+        if (isCode && (v.patternMismatch || v.tooShort)) return 'Код — это 6 цифр из письма';
+        if (v.tooShort) return `Слишком коротко — нужно хотя бы ${input.minLength} символов`;
+        if (v.tooLong) return `Слишком длинно — не больше ${input.maxLength} символов`;
+        return input.validationMessage;
+    }
+
+    function clearFieldError(input) {
+        input.classList.remove('is-invalid');
+        input.removeAttribute('aria-invalid');
+        // убираем и нашу пометку, и пометку с сервера («Неверный код» и т.п.) —
+        // ученик уже исправляет поле
+        input.parentElement.querySelectorAll('.invalid-feedback').forEach((el) => el.remove());
+    }
+
+    let focusedInvalid = false;
+    document.addEventListener('invalid', (e) => {
+        const input = e.target;
+        if (!(input instanceof HTMLInputElement || input instanceof HTMLTextAreaElement)) return;
+        e.preventDefault(); // прячем системное окошко браузера
+
+        // первое событие этой попытки отправки: снимаем старые пометки с полей,
+        // которые уже исправлены (например, подставлены автозаполнением без набора)
+        if (!focusedInvalid && input.form) {
+            input.form.querySelectorAll('.is-invalid').forEach((el) => {
+                if (el.validity && el.validity.valid) clearFieldError(el);
+            });
+        }
+
+        clearFieldError(input);
+        const note = document.createElement('div');
+        note.className = 'invalid-feedback';
+        note.id = (input.id || input.name || 'field') + '-error';
+        note.setAttribute('role', 'alert');
+        note.textContent = validationText(input);
+        input.insertAdjacentElement('afterend', note);
+
+        input.classList.add('is-invalid');
+        input.setAttribute('aria-invalid', 'true');
+        input.setAttribute('aria-describedby', note.id);
+
+        // браузер ставит фокус на первое неверное поле сам, только если показывает
+        // своё окошко — делаем это вручную
+        if (!focusedInvalid) {
+            focusedInvalid = true;
+            input.focus({ preventScroll: false });
+            if (!reduceMotion) {
+                input.classList.remove('field-nudge');
+                void input.offsetWidth; // перезапуск анимации при повторной ошибке
+                input.classList.add('field-nudge');
+            }
+            setTimeout(() => { focusedInvalid = false; }, 0);
+        }
+    }, true);
+
+    document.addEventListener('input', (e) => {
+        const input = e.target;
+        if (input.classList && input.classList.contains('is-invalid')) clearFieldError(input);
+    });
+
+    document.addEventListener('animationend', (e) => {
+        if (e.animationName === 'nudge') e.target.classList.remove('field-nudge');
+    });
+
     // ---------- Рисунки на полях слегка следуют за мышью ----------
     const doodles = document.querySelector('.doodles');
     if (doodles && !reduceMotion) {
