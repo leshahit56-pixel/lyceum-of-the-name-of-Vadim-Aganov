@@ -1,47 +1,47 @@
 def get_tasks_for_lesson(lesson_id):
     if lesson_id == 1:
         return [
-            {'id': 1, 'lesson_id': 1, 'title': 'Первое слово', 'points': 10, 'difficulty': 'easy',
+            {'id': 1, 'lesson_id': 1, 'title': 'Первое слово', 'points': 5, 'difficulty': 'easy',
              'description': '<p>Просто выведите слово "Привет".</p>',
              'starter_code': '', 'status': None,
              'tests': [{"input": [], "expected": ['Привет']}]},
 
-            {'id': 2, 'lesson_id': 1, 'title': 'Две строки', 'points': 10, 'difficulty': 'easy',
+            {'id': 2, 'lesson_id': 1, 'title': 'Две строки', 'points': 5, 'difficulty': 'easy',
              'description': '<p>Выведите "Питон" на первой строке и "Крутой" на второй.</p>',
              'starter_code': '', 'status': None,
              'tests': [{"input": [], "expected": ['Питон', 'Крутой']}]},
 
-            {'id': 3, 'lesson_id': 1, 'title': 'Три слова через разделитель', 'points': 10, 'difficulty': 'easy',
+            {'id': 3, 'lesson_id': 1, 'title': 'Три слова через разделитель', 'points': 5, 'difficulty': 'easy',
              'description': '<p>Выведите слова "Раз", "Два", "Три" в одну строку через дефис, используя <b>sep</b>.</p>',
              'starter_code': '', 'status': None,
              'tests': [{"input": [], "expected": ['Раз-Два-Три']}]},
 
-            {'id': 4, 'lesson_id': 1, 'title': 'Без перехода на строку', 'points': 11, 'difficulty': 'medium',
+            {'id': 4, 'lesson_id': 1, 'title': 'Без перехода на строку', 'points': 10, 'difficulty': 'medium',
              'description': '<p>Напишите два вызова print, но так, чтобы результат "Hello" и "World" вывелся в одну строку слитно, используя <b>end</b>.</p>',
              'starter_code': '', 'status': None,
              'tests': [{"input": [], "expected": ['HelloWorld']}]},
 
-            {'id': 5, 'lesson_id': 1, 'title': 'Адресная строка', 'points': 11, 'difficulty': 'medium',
-             'description': '<p>Выведите три части пути: "C:", "Users", "Admin" так, чтобы они разделялись обратным слешем (\). Используйте <b>sep</b>.</p>',
+            {'id': 5, 'lesson_id': 1, 'title': 'Адресная строка', 'points': 10, 'difficulty': 'medium',
+             'description': '<p>Выведите три части пути: "C:", "Users", "Admin" так, чтобы они разделялись обратным слешем (&#92;). Используйте <b>sep</b>.</p>',
              'starter_code': '', 'status': None,
              'tests': [{"input": [], "expected": ['C:\\Users\\Admin']}]},
 
-            {'id': 6, 'lesson_id': 1, 'title': 'Точка в конце', 'points': 11, 'difficulty': 'medium',
+            {'id': 6, 'lesson_id': 1, 'title': 'Точка в конце', 'points': 10, 'difficulty': 'medium',
              'description': '<p>Выведите предложение "Я учусь", и сделайте так, чтобы в конце <b>print</b> автоматически ставилась точка, используя <b>end</b>.</p>',
              'starter_code': '', 'status': None,
              'tests': [{"input": [], "expected": ['Я учусь.']}]},
 
-            {'id': 7, 'lesson_id': 1, 'title': 'Магическая последовательность', 'points': 12, 'difficulty': 'hard',
+            {'id': 7, 'lesson_id': 1, 'title': 'Магическая последовательность', 'points': 15, 'difficulty': 'hard',
              'description': '<p>Выведите цифры 1, 2, 3 так, чтобы между ними стояло " < ", а в конце всей строки был восклицательный знак.</p>',
              'starter_code': '', 'status': None,
              'tests': [{"input": [], "expected": ['1 < 2 < 3!']}]},
 
-            {'id': 8, 'lesson_id': 1, 'title': 'Квадрат из символов', 'points': 12, 'difficulty': 'hard',
+            {'id': 8, 'lesson_id': 1, 'title': 'Квадрат из символов', 'points': 15, 'difficulty': 'hard',
              'description': '<p>Выведите квадрат 2x2 из символов "#", используя аргументы <b>sep</b> и <b>end</b> так, чтобы кода было минимум.</p>',
              'starter_code': '', 'status': None,
              'tests': [{"input": [], "expected": ['##', '##']}]},
 
-            {'id': 9, 'lesson_id': 1, 'title': 'Вадим Маликович и приветствие', 'points': 12, 'difficulty': 'hard',
+            {'id': 9, 'lesson_id': 1, 'title': 'Вадим Маликович и приветствие', 'points': 20, 'difficulty': 'hard',
              'description': '<p>Вадим Маликович заходит в аудиторию "Лицея" и хочет поприветствовать студентов. Напишите программу, которая выводит название учебного заведения и его слова.</p><p><strong>Формат вывода:</strong> Две строки: "Лицей имени Вадима Аганова" и "Вадим Маликович: Всем добрый день!".</p>',
              'starter_code': '', 'status': None,
              'tests': [
@@ -50,7 +50,7 @@ def get_tasks_for_lesson(lesson_id):
         ]
     elif lesson_id == 2:
         return [
-            {'id': 1, 'lesson_id': 2, 'title': 'Теплее или холоднее', 'points': 10, 'difficulty': 'easy',
+            {'id': 1, 'lesson_id': 2, 'title': 'Теплее или холоднее', 'points': 5, 'difficulty': 'easy',
              'description': '<p>Программа должна определить, замерзнет ли вода. Если температура 0 или ниже — "Лед", если выше 0 — "Вода".</p><p><strong>Формат ввода:</strong> Целое число.</p><p><strong>Формат вывода:</strong> "Лед" или "Вода".</p><p><strong>Пример 1:</strong><br>Ввод:<br>-5<br>Вывод:<br>Лед</p>',
              'starter_code': '', 'status': None,
              'tests': [
@@ -59,7 +59,7 @@ def get_tasks_for_lesson(lesson_id):
                  {"input": ['0'], "expected": ['Лед']},
              ]},
 
-            {'id': 2, 'lesson_id': 2, 'title': 'Фейс-контроль', 'points': 10, 'difficulty': 'easy',
+            {'id': 2, 'lesson_id': 2, 'title': 'Фейс-контроль', 'points': 5, 'difficulty': 'easy',
              'description': '<p>Вход в клуб разрешен только с 18 лет. Проверьте возраст гостя.</p><p><strong>Формат ввода:</strong> Целое число.</p><p><strong>Формат вывода:</strong> "Проходи" или "Рано еще".</p>',
              'starter_code': '', 'status': None,
              'tests': [
@@ -68,7 +68,7 @@ def get_tasks_for_lesson(lesson_id):
                  {"input": ['21'], "expected": ['Проходи']},
              ]},
 
-            {'id': 3, 'lesson_id': 2, 'title': 'Чет-нечет', 'points': 10, 'difficulty': 'easy',
+            {'id': 3, 'lesson_id': 2, 'title': 'Чет-нечет', 'points': 5, 'difficulty': 'easy',
              'description': '<p>Определите, является ли число четным.</p><p><strong>Формат ввода:</strong> Целое число.</p><p><strong>Формат вывода:</strong> "Четное" или "Нечетное".</p>',
              'starter_code': '', 'status': None,
              'tests': [
@@ -77,33 +77,38 @@ def get_tasks_for_lesson(lesson_id):
                  {"input": ['0'], "expected": ['Четное']},
              ]},
 
-            {'id': 4, 'lesson_id': 2, 'title': 'Светофор', 'points': 11, 'difficulty': 'medium',
+            {'id': 4, 'lesson_id': 2, 'title': 'Светофор', 'points': 10, 'difficulty': 'medium',
              'description': '<p>Напишите логику светофора. Если "red" — "Стоп", "yellow" — "Жди", "green" — "Иди". Если введено что-то другое — "Светофор сломался".</p><p><strong>Формат ввода:</strong> Строка.</p><p><strong>Формат вывода:</strong> Сообщение.</p>',
              'starter_code': '', 'status': None,
              'tests': [
                  {"input": ['red'], "expected": ['Стоп']},
                  {"input": ['green'], "expected": ['Иди']},
                  {"input": ['blue'], "expected": ['Светофор сломался']},
+                 {"input": ['yellow'], "expected": ['Жди']},
+                 {"input": ['Red'], "expected": ['Светофор сломался']},
              ]},
 
-            {'id': 5, 'lesson_id': 2, 'title': 'Магический квадрат', 'points': 11, 'difficulty': 'medium',
+            {'id': 5, 'lesson_id': 2, 'title': 'Кто больше?', 'points': 10, 'difficulty': 'medium',
              'description': '<p>Сравните два числа. Выведите знак сравнения (>, <, ==) между ними.</p><p><strong>Формат ввода:</strong> Два целых числа, каждое с новой строки.</p><p><strong>Формат вывода:</strong> Строка вида "A знак B".</p>',
              'starter_code': '', 'status': None,
              'tests': [
                  {"input": ['5', '10'], "expected": ['5 < 10']},
                  {"input": ['10', '10'], "expected": ['10 == 10']},
                  {"input": ['7', '3'], "expected": ['7 > 3']},
+                 {"input": ['-2', '-8'], "expected": ['-2 > -8']},
              ]},
 
-            {'id': 6, 'lesson_id': 2, 'title': 'Калькулятор скидок', 'points': 11, 'difficulty': 'medium',
+            {'id': 6, 'lesson_id': 2, 'title': 'Калькулятор скидок', 'points': 10, 'difficulty': 'medium',
              'description': '<p>Магазин дает скидку 10%, если сумма покупки больше 1000. Выведите итоговую цену.</p><p><strong>Формат ввода:</strong> Целое число.</p><p><strong>Формат вывода:</strong> Число (float).</p>',
              'starter_code': '', 'status': None,
              'tests': [
                  {"input": ['1200'], "expected": ['1080.0']},
                  {"input": ['500'], "expected": ['500.0']},
+                 {"input": ['1000'], "expected": ['1000.0']},
+                 {"input": ['1001'], "expected": ['900.9']},
              ]},
 
-            {'id': 7, 'lesson_id': 2, 'title': 'Координатная четверть', 'points': 12, 'difficulty': 'hard',
+            {'id': 7, 'lesson_id': 2, 'title': 'Координатная четверть', 'points': 15, 'difficulty': 'hard',
              'description': '<p>Определите номер четверти для точки (x, y). Оба числа не равны 0.</p><p><strong>Формат ввода:</strong> Два целых числа.</p><p><strong>Формат вывода:</strong> Номер четверти (1, 2, 3 или 4).</p>',
              'starter_code': '', 'status': None,
              'tests': [
@@ -113,28 +118,36 @@ def get_tasks_for_lesson(lesson_id):
                  {"input": ['5', '-5'], "expected": ['4']},
              ]},
 
-            {'id': 8, 'lesson_id': 2, 'title': 'Високосный год', 'points': 12, 'difficulty': 'hard',
+            {'id': 8, 'lesson_id': 2, 'title': 'Високосный год', 'points': 15, 'difficulty': 'hard',
              'description': '<p>Год является високосным, если он кратен 4, но не кратен 100, либо кратен 400.</p><p><strong>Формат ввода:</strong> Целое число.</p><p><strong>Формат вывода:</strong> "YES" или "NO".</p>',
              'starter_code': '', 'status': None,
              'tests': [
                  {"input": ['2024'], "expected": ['YES']},
                  {"input": ['2000'], "expected": ['YES']},
                  {"input": ['1900'], "expected": ['NO']},
+                 {"input": ['2023'], "expected": ['NO']},
+                 {"input": ['2100'], "expected": ['NO']},
+                 {"input": ['1600'], "expected": ['YES']},
              ]},
 
-            {'id': 9, 'lesson_id': 2, 'title': 'Вадим Маликович и строгий экзамен', 'points': 12, 'difficulty': 'hard',
-             'description': '<p>Вадим Маликович проверяет работу. Если баллов 90+ — "Отлично, в Лицей!", 50-89 — "Нужно доработать", меньше 50 — "Я тебе не нейросеть...". Но если введено ровно 120 — "Мастер-класс от создателя!".</p><p><strong>Формат ввода:</strong> Целое число.</p><p><strong>Формат вывода:</strong> Вердикт Вадима.</p>',
+            {'id': 9, 'lesson_id': 2, 'title': 'Вадим Маликович и строгий экзамен', 'points': 20, 'difficulty': 'hard',
+             'description': '<p>Вадим Маликович проверяет работу. Если баллов 90 и больше — "Отлично, в Лицей!", от 50 до 89 включительно — "Нужно доработать", меньше 50 — "Я тебе не нейросеть...". Но если введено ровно 120 — "Мастер-класс от создателя!".</p><p><strong>Формат ввода:</strong> Целое число.</p><p><strong>Формат вывода:</strong> Вердикт Вадима.</p>',
              'starter_code': '', 'status': None,
              'tests': [
                  {"input": ['120'], "expected": ['Мастер-класс от создателя!']},
                  {"input": ['95'], "expected": ['Отлично, в Лицей!']},
                  {"input": ['60'], "expected": ['Нужно доработать']},
                  {"input": ['30'], "expected": ['Я тебе не нейросеть...']},
+                 {"input": ['90'], "expected": ['Отлично, в Лицей!']},
+                 {"input": ['89'], "expected": ['Нужно доработать']},
+                 {"input": ['50'], "expected": ['Нужно доработать']},
+                 {"input": ['49'], "expected": ['Я тебе не нейросеть...']},
+                 {"input": ['121'], "expected": ['Отлично, в Лицей!']},
              ]},
         ]
     elif lesson_id == 3:
         return [
-            {'id': 1, 'lesson_id': 3, 'title': 'Секретный код', 'points': 10, 'difficulty': 'easy',
+            {'id': 1, 'lesson_id': 3, 'title': 'Секретный код', 'points': 5, 'difficulty': 'easy',
              'description': '<p>Агент получил зашифрованное сообщение: три числа. Каждое число — это код символа. Помогите агенту прочитать послание.</p><p><strong>Формат ввода:</strong> Три целых числа, каждое с новой строки.</p><p><strong>Формат вывода:</strong> Строка из символов.</p><p><strong>Пример 1:</strong><br>Ввод:<br>72<br>105<br>33<br>Вывод:<br>Hi!</p><p><strong>Пример 2:</strong><br>Ввод:<br>80<br>121<br>116<br>Вывод:<br>Pyt</p>',
              'starter_code': '', 'status': None,
              'tests': [
@@ -143,7 +156,7 @@ def get_tasks_for_lesson(lesson_id):
                  {"input": ['65', '66', '67'], "expected": ['ABC']},
              ]},
 
-            {'id': 2, 'lesson_id': 3, 'title': 'Детский праздник', 'points': 10, 'difficulty': 'easy',
+            {'id': 2, 'lesson_id': 3, 'title': 'Детский праздник', 'points': 5, 'difficulty': 'easy',
              'description': '<p>На день рождения к Пете пришли друзья. Мама купила мешок конфет и сказала разделить их поровну на всех, а остаток отдать имениннику.</p><p><strong>Формат ввода:</strong> Два целых числа, каждое с новой строки: сначала количество конфет, затем количество детей.</p><p><strong>Формат вывода:</strong> Два числа через пробел: сколько конфет получит каждый и сколько останется Пете.</p><p><strong>Пример 1:</strong><br>Ввод:<br>17<br>5<br>Вывод:<br>3 2</p><p><strong>Пример 2:</strong><br>Ввод:<br>42<br>10<br>Вывод:<br>4 2</p>',
              'starter_code': '', 'status': None,
              'tests': [
@@ -152,7 +165,7 @@ def get_tasks_for_lesson(lesson_id):
                  {"input": ['10', '3'], "expected": ['3 1']},
              ]},
 
-            {'id': 3, 'lesson_id': 3, 'title': 'Расстояние от дома', 'points': 10, 'difficulty': 'easy',
+            {'id': 3, 'lesson_id': 3, 'title': 'Расстояние от дома', 'points': 5, 'difficulty': 'easy',
              'description': '<p>Турист отмечал на карте свои перемещения: положительные числа — движение на север, отрицательные — на юг. В конце дня он записал одно итоговое число. Но ему нужно узнать, на каком расстоянии от дома (по модулю) он оказался.</p><p><strong>Формат ввода:</strong> Одно число (может быть целым или дробным).</p><p><strong>Формат вывода:</strong> Неотрицательное число — расстояние от нуля.</p><p><strong>Пример 1:</strong><br>Ввод:<br>-42<br>Вывод:<br>42.0</p><p><strong>Пример 2:</strong><br>Ввод:<br>-3.14<br>Вывод:<br>3.14</p><p><strong>Пример 3:</strong><br>Ввод:<br>15.7<br>Вывод:<br>15.7</p>',
              'starter_code': '', 'status': None,
              'tests': [
@@ -162,7 +175,7 @@ def get_tasks_for_lesson(lesson_id):
                  {"input": ['0'], "expected": ['0.0']},
              ]},
 
-            {'id': 4, 'lesson_id': 3, 'title': 'Инженерный калькулятор', 'points': 11, 'difficulty': 'medium',
+            {'id': 4, 'lesson_id': 3, 'title': 'Инженерный калькулятор', 'points': 10, 'difficulty': 'medium',
              'description': '<p>Инженеру нужна программа, которая выполняет одну арифметическую операцию над двумя числами.</p><p><strong>Формат ввода:</strong> Три строки: первое число, знак операции (+, -, *, /, **, //, %), второе число. Числа могут быть целыми или дробными.</p><p><strong>Формат вывода:</strong> Результат вычисления.</p><p><strong>Пример 1:</strong><br>Ввод:<br>17<br>%<br>5<br>Вывод:<br>2.0</p><p><strong>Пример 2:</strong><br>Ввод:<br>2<br>**<br>10<br>Вывод:<br>1024.0</p><p><strong>Пример 3:</strong><br>Ввод:<br>15<br>/<br>4<br>Вывод:<br>3.75</p><p><strong>Пример 4:</strong><br>Ввод:<br>20<br>//<br>6<br>Вывод:<br>3.0</p>',
              'starter_code': '', 'status': None,
              'tests': [
@@ -172,8 +185,8 @@ def get_tasks_for_lesson(lesson_id):
                  {"input": ['20', '//', '6'], "expected": ['3.0']},
              ]},
 
-            {'id': 5, 'lesson_id': 3, 'title': 'Метеостанция', 'points': 11, 'difficulty': 'medium',
-             'description': '<p>Метеоролог записал показания термометра за неделю. Ему нужно определить самую высокую и самую низкую температуру, а также среднюю, округлённую до одного знака.</p><p><strong>Формат ввода:</strong> Шесть чисел, каждое с новой строки. Числа могут быть целыми или дробными.</p><p><strong>Формат вывода:</strong> Три строки: максимум и минимум через пробел, средняя (округлить до 1 знака), тип данных средней.</p><p><strong>Пример 1:</strong><br>Ввод:<br>-5.2<br>-3<br>0<br>2.5<br>-1<br>-7.3<br>Вывод:<br>2.5 -7.3<br>-2.3<br>&lt;class \'float\'&gt;</p><p><strong>Пример 2:</strong><br>Ввод:<br>12<br>15<br>10<br>14<br>13<br>16<br>Вывод:<br>16.0 10.0<br>13.3<br>&lt;class \'float\'&gt;</p>',
+            {'id': 5, 'lesson_id': 3, 'title': 'Метеостанция', 'points': 10, 'difficulty': 'medium',
+             'description': '<p>Метеоролог записал показания термометра за шесть дней. Ему нужно определить самую высокую и самую низкую температуру, а также среднюю, округлённую до одного знака.</p><p><strong>Формат ввода:</strong> Шесть чисел, каждое с новой строки. Числа могут быть целыми или дробными.</p><p><strong>Формат вывода:</strong> Три строки: максимум и минимум через пробел, средняя (округлить до 1 знака), тип данных средней.</p><p><strong>Пример 1:</strong><br>Ввод:<br>-5.2<br>-3<br>0<br>2.5<br>-1<br>-7.3<br>Вывод:<br>2.5 -7.3<br>-2.3<br>&lt;class \'float\'&gt;</p><p><strong>Пример 2:</strong><br>Ввод:<br>12<br>15<br>10<br>14<br>13<br>16<br>Вывод:<br>16.0 10.0<br>13.3<br>&lt;class \'float\'&gt;</p>',
              'starter_code': '', 'status': None,
              'tests': [
                  {"input": ['-5.2', '-3', '0', '2.5', '-1', '-7.3'],
@@ -182,7 +195,7 @@ def get_tasks_for_lesson(lesson_id):
                  {"input": ['1', '2', '3', '4', '5', '6'], "expected": ['6.0 1.0', '3.5', "<class 'float'>"]},
              ]},
 
-            {'id': 6, 'lesson_id': 3, 'title': 'Анализ пароля', 'points': 11, 'difficulty': 'medium',
+            {'id': 6, 'lesson_id': 3, 'title': 'Анализ пароля', 'points': 10, 'difficulty': 'medium',
              'description': '<p>Пользователь придумал пароль. Система проверяет его длину и выводит тип данных этой длины.</p><p><strong>Формат ввода:</strong> Строка — пароль.</p><p><strong>Формат вывода:</strong> Две строки: длина пароля, тип данных длины.</p><p><strong>Пример 1:</strong><br>Ввод:<br>qwerty123<br>Вывод:<br>9<br>&lt;class \'int\'&gt;</p><p><strong>Пример 2:</strong><br>Ввод:<br>abc<br>Вывод:<br>3<br>&lt;class \'int\'&gt;</p>',
              'starter_code': '', 'status': None,
              'tests': [
@@ -191,7 +204,7 @@ def get_tasks_for_lesson(lesson_id):
                  {"input": [''], "expected": ['0', "<class 'int'>"]},
              ]},
 
-            {'id': 7, 'lesson_id': 3, 'title': 'Программист-археолог', 'points': 12, 'difficulty': 'hard',
+            {'id': 7, 'lesson_id': 3, 'title': 'Программист-археолог', 'points': 15, 'difficulty': 'hard',
              'description': '<p>Археолог нашёл древний диск с данными. Чтобы прочитать символ, нужно знать его код в трёх системах счисления.</p><p><strong>Формат ввода:</strong> Один символ.</p><p><strong>Формат вывода:</strong> Три строки: код в десятичной, двоичной и шестнадцатеричной системе.</p><p><strong>Пример 1:</strong><br>Ввод:<br>Z<br>Вывод:<br>90<br>0b1011010<br>0x5a</p><p><strong>Пример 2:</strong><br>Ввод:<br>@<br>Вывод:<br>64<br>0b1000000<br>0x40</p>',
              'starter_code': '', 'status': None,
              'tests': [
@@ -200,7 +213,7 @@ def get_tasks_for_lesson(lesson_id):
                  {"input": ['!'], "expected": ['33', '0b100001', '0x21']},
              ]},
 
-            {'id': 8, 'lesson_id': 3, 'title': 'Олимпиадный приз', 'points': 12, 'difficulty': 'hard',
+            {'id': 8, 'lesson_id': 3, 'title': 'Олимпиадный приз', 'points': 15, 'difficulty': 'hard',
              'description': '<p>На олимпиаде три победителя набрали разное количество баллов. Главный приз получает участник с максимальным баллом. Утешительные призы получают двое оставшихся. Найдите сумму баллов утешительных призов и сколько процентов от максимума она составляет.</p><p><strong>Формат ввода:</strong> Три целых числа, каждое с новой строки.</p><p><strong>Формат вывода:</strong> Две строки: сумма двух меньших, процент от максимума (округлить до целого).</p><p><strong>Пример 1:</strong><br>Ввод:<br>5<br>12<br>9<br>Вывод:<br>14<br>117</p><p><strong>Пример 2:</strong><br>Ввод:<br>100<br>50<br>75<br>Вывод:<br>125<br>125</p>',
              'starter_code': '', 'status': None,
              'tests': [
@@ -209,8 +222,8 @@ def get_tasks_for_lesson(lesson_id):
                  {"input": ['10', '20', '30'], "expected": ['30', '100']},
              ]},
 
-            {'id': 9, 'lesson_id': 3, 'title': 'Вадим Маликович и ручные проверки', 'points': 12, 'difficulty': 'hard',
-             'description': '<p>Вадим Маликович получил от студента три числа: количество задач, количество строк кода и количество отступов. Он вычисляет индекс лени: (задачи * строки) // (отступы * 2). Если > 100 — "Я тебе не нейросеть...", 50-100 — "Ладно, проверю...", < 50 — "Идеально...".</p><p><strong>Формат ввода:</strong> Три целых числа, каждое с новой строки.</p><p><strong>Формат вывода:</strong> Индекс лени в восьмеричной системе, максимальное из трёх чисел, тип данных индекса, вердикт.</p><p><strong>Пример:</strong><br>Ввод:<br>10<br>200<br>2<br>Вывод:<br>0o764<br>200<br>&lt;class \'int\'&gt;<br>Я тебе не нейросеть, чтобы за тебя код писать.</p>',
+            {'id': 9, 'lesson_id': 3, 'title': 'Вадим Маликович и ручные проверки', 'points': 20, 'difficulty': 'hard',
+             'description': '<p>Вадим Маликович получил от студента три числа: количество задач, количество строк кода и количество отступов. Он вычисляет индекс лени: (задачи * строки) // (отступы * 2) и выносит вердикт:</p><ul><li>индекс больше 100 — "Я тебе не нейросеть, чтобы за тебя код писать."</li><li>от 50 до 100 включительно — "Ладно, проверю, но в следующий раз — нейросеть."</li><li>меньше 50 — "Идеально, ставлю пятёрку."</li></ul><p><strong>Формат ввода:</strong> Три целых числа, каждое с новой строки.</p><p><strong>Формат вывода:</strong> Четыре строки: индекс лени в восьмеричной системе, максимальное из трёх чисел, тип данных индекса, вердикт.</p><p><strong>Пример:</strong><br>Ввод:<br>10<br>200<br>2<br>Вывод:<br>0o764<br>200<br>&lt;class \'int\'&gt;<br>Я тебе не нейросеть, чтобы за тебя код писать.</p>',
              'starter_code': '', 'status': None,
              'tests': [
                  {"input": ['10', '200', '2'],
@@ -218,11 +231,15 @@ def get_tasks_for_lesson(lesson_id):
                  {"input": ['2', '5', '5'], "expected": ['0o1', '5', "<class 'int'>", 'Идеально, ставлю пятёрку.']},
                  {"input": ['8', '25', '2'],
                   "expected": ['0o62', '25', "<class 'int'>", 'Ладно, проверю, но в следующий раз — нейросеть.']},
+                 # границы: ровно 100 и ровно 49
+                 {"input": ['20', '10', '1'],
+                  "expected": ['0o144', '20', "<class 'int'>", 'Ладно, проверю, но в следующий раз — нейросеть.']},
+                 {"input": ['7', '14', '1'], "expected": ['0o61', '14', "<class 'int'>", 'Идеально, ставлю пятёрку.']},
              ]},
         ]
     elif lesson_id == 4:
         return [
-            {'id': 1, 'lesson_id': 4, 'title': 'Робот-пылесос', 'points': 10, 'difficulty': 'easy',
+            {'id': 1, 'lesson_id': 4, 'title': 'Робот-пылесос', 'points': 5, 'difficulty': 'easy',
              'description': '<p>Робот-пылесос движется по комнате и сообщает, сколько метров он проехал. Выведите пройденное расстояние от 1 до N метров.</p><p><strong>Формат ввода:</strong> Одно целое число N.</p><p><strong>Формат вывода:</strong> N строк вида "Проехал X метр(ов)".</p><p><strong>Пример:</strong><br>Ввод:<br>4<br>Вывод:<br>Проехал 1 метр(ов)<br>Проехал 2 метр(ов)<br>Проехал 3 метр(ов)<br>Проехал 4 метр(ов)</p>',
              'starter_code': '', 'status': None,
              'tests': [
@@ -232,7 +249,7 @@ def get_tasks_for_lesson(lesson_id):
                  {"input": ['1'], "expected": ['Проехал 1 метр(ов)']},
              ]},
 
-            {'id': 2, 'lesson_id': 4, 'title': 'Космический запуск', 'points': 10, 'difficulty': 'easy',
+            {'id': 2, 'lesson_id': 4, 'title': 'Космический запуск', 'points': 5, 'difficulty': 'easy',
              'description': '<p>Центр управления полётами ведёт обратный отсчёт перед запуском ракеты. Выведите числа от N до 1, а затем слово "Поехали!".</p><p><strong>Формат ввода:</strong> Одно целое число N.</p><p><strong>Формат вывода:</strong> N строк с числами, затем строка "Поехали!".</p><p><strong>Пример:</strong><br>Ввод:<br>3<br>Вывод:<br>3<br>2<br>1<br>Поехали!</p>',
              'starter_code': '', 'status': None,
              'tests': [
@@ -241,7 +258,7 @@ def get_tasks_for_lesson(lesson_id):
                  {"input": ['5'], "expected": ['5', '4', '3', '2', '1', 'Поехали!']},
              ]},
 
-            {'id': 3, 'lesson_id': 4, 'title': 'Зарядка', 'points': 10, 'difficulty': 'easy',
+            {'id': 3, 'lesson_id': 4, 'title': 'Зарядка', 'points': 5, 'difficulty': 'easy',
              'description': '<p>Тренер просит сделать N отжиманий. После каждого десятого — "Есть!". Выведите номера отжиманий, помечая каждое десятое.</p><p><strong>Формат ввода:</strong> Одно целое число N.</p><p><strong>Формат вывода:</strong> N строк с номерами. После каждого числа, кратного 10, через пробел слово "Есть!".</p><p><strong>Пример:</strong><br>Ввод:<br>25<br>Вывод:<br>1<br>2<br>...<br>10 Есть!<br>11<br>...<br>20 Есть!<br>21<br>22<br>23<br>24<br>25</p>',
              'starter_code': '', 'status': None,
              'tests': [
@@ -252,7 +269,7 @@ def get_tasks_for_lesson(lesson_id):
                                '16', '17', '18', '19', '20 Есть!']},
              ]},
 
-            {'id': 4, 'lesson_id': 4, 'title': 'Непослушный робот', 'points': 11, 'difficulty': 'medium',
+            {'id': 4, 'lesson_id': 4, 'title': 'Непослушный робот', 'points': 10, 'difficulty': 'medium',
              'description': '<p>Робот принимает команды: "вперёд", "назад", "стоп". Команда "вперёд" увеличивает расстояние на 10, "назад" уменьшает на 10. Робот не может уйти в минус. Команда "стоп" завершает работу.</p><p><strong>Формат ввода:</strong> Несколько строк с командами, каждая с новой строки. Последняя команда — "стоп".</p><p><strong>Формат вывода:</strong> После каждой команды (кроме "стоп") — текущее положение робота. Если "назад" привела бы к минусу — "Робот упёрся в стену".</p><p><strong>Пример:</strong><br>Ввод:<br>вперёд<br>вперёд<br>назад<br>назад<br>назад<br>вперёд<br>стоп<br>Вывод:<br>10<br>20<br>10<br>0<br>Робот упёрся в стену<br>10</p>',
              'starter_code': '', 'status': None,
              'tests': [
@@ -262,7 +279,7 @@ def get_tasks_for_lesson(lesson_id):
                  {"input": ['назад', 'стоп'], "expected": ['Робот упёрся в стену']},
              ]},
 
-            {'id': 5, 'lesson_id': 4, 'title': 'Капризный покупатель', 'points': 11, 'difficulty': 'medium',
+            {'id': 5, 'lesson_id': 4, 'title': 'Капризный покупатель', 'points': 10, 'difficulty': 'medium',
              'description': '<p>Кассир сканирует цены. Если товар дороже 1000 рублей — "Дорогой товар, проверьте цену!" и не прибавлять к сумме. Ввод 0 — конец покупок.</p><p><strong>Формат ввода:</strong> Целые числа (цены), каждое с новой строки. Последнее число — 0.</p><p><strong>Формат вывода:</strong> Для каждого пропущенного товара — "Дорогой товар, проверьте цену!". В конце — итоговая сумма.</p><p><strong>Пример:</strong><br>Ввод:<br>150<br>1200<br>300<br>2500<br>50<br>0<br>Вывод:<br>Дорогой товар, проверьте цену!<br>Дорогой товар, проверьте цену!<br>500</p>',
              'starter_code': '', 'status': None,
              'tests': [
@@ -272,7 +289,7 @@ def get_tasks_for_lesson(lesson_id):
                  {"input": ['2000', '0'], "expected": ['Дорогой товар, проверьте цену!', '0']},
              ]},
 
-            {'id': 6, 'lesson_id': 4, 'title': 'Детектор лжи', 'points': 11, 'difficulty': 'medium',
+            {'id': 6, 'lesson_id': 4, 'title': 'Детектор лжи', 'points': 10, 'difficulty': 'medium',
              'description': '<p>Следователь допрашивает подозреваемого. Ответы: "да", "нет", "стоп". Если три "нет" подряд — "Ложь!". Если "стоп" раньше — "Допрос окончен".</p><p><strong>Формат ввода:</strong> Несколько строк с ответами. Последний ответ — "стоп" или три "нет" подряд.</p><p><strong>Формат вывода:</strong> Если три "нет" подряд — "Ложь!". Если "стоп" раньше — "Допрос окончен".</p><p><strong>Пример 1:</strong><br>Ввод:<br>да<br>нет<br>нет<br>нет<br>Вывод:<br>Ложь!</p><p><strong>Пример 2:</strong><br>Ввод:<br>да<br>нет<br>да<br>нет<br>стоп<br>Вывод:<br>Допрос окончен</p>',
              'starter_code': '', 'status': None,
              'tests': [
@@ -281,7 +298,7 @@ def get_tasks_for_lesson(lesson_id):
                  {"input": ['нет', 'нет', 'нет'], "expected": ['Ложь!']},
              ]},
 
-            {'id': 7, 'lesson_id': 4, 'title': 'Шифровальщик-2', 'points': 12, 'difficulty': 'hard',
+            {'id': 7, 'lesson_id': 4, 'title': 'Шифровальщик', 'points': 15, 'difficulty': 'hard',
              'description': '<p>Агент передаёт сообщения, состоящие из отдельных символов. Каждый символ вводится с новой строки. Пустая строка — конец сообщения. Найдите символ с наибольшим кодом и количество символов.</p><p><strong>Формат ввода:</strong> Несколько строк с одиночными символами. Пустая строка — конец.</p><p><strong>Формат вывода:</strong> Две строки: символ с наибольшим кодом, общее количество символов.</p><p><strong>Пример:</strong><br>Ввод:<br>A<br>z<br>5<br>m<br><br>Вывод:<br>z<br>4</p>',
              'starter_code': '', 'status': None,
              'tests': [
@@ -290,7 +307,7 @@ def get_tasks_for_lesson(lesson_id):
                  {"input": ['X', ''], "expected": ['X', '1']},
              ]},
 
-            {'id': 8, 'lesson_id': 4, 'title': 'Гадалка', 'points': 12, 'difficulty': 'hard',
+            {'id': 8, 'lesson_id': 4, 'title': 'Гадалка', 'points': 15, 'difficulty': 'hard',
              'description': '<p>Гадалка записывает возраст посетителей. Ввод 0 — конец. Найдите самого молодого, самого старого и есть ли ровесники.</p><p><strong>Формат ввода:</strong> Целые положительные числа (возраст), каждое с новой строки. Последнее — 0.</p><p><strong>Формат вывода:</strong> Три строки: "Самый молодой: X", "Самый старый: Y", "Есть ровесники" или "Нет ровесников".</p><p><strong>Пример 1:</strong><br>Ввод:<br>25<br>42<br>25<br>18<br>0<br>Вывод:<br>Самый молодой: 18<br>Самый старый: 42<br>Есть ровесники</p>',
              'starter_code': '', 'status': None,
              'tests': [
@@ -301,8 +318,8 @@ def get_tasks_for_lesson(lesson_id):
                  {"input": ['5', '5', '0'], "expected": ['Самый молодой: 5', 'Самый старый: 5', 'Есть ровесники']},
              ]},
 
-            {'id': 9, 'lesson_id': 4, 'title': 'Вадим Маликович и бесконечный цикл', 'points': 12, 'difficulty': 'hard',
-             'description': '<p>Вадим Маликович проверяет, сколько раз студенты готовы нажимать Enter. Секретный код выхода: 120. Программа считает попытки, максимум, минимум и был ли введён 0.</p><p><strong>Формат ввода:</strong> Целые числа, каждое с новой строки. Число 120 — сигнал остановки.</p><p><strong>Формат вывода:</strong> Четыре строки: количество попыток (не считая 120), максимум, минимум, "Обнаружена капитуляция" или "Без капитуляции". Затем "Вадим Маликович жмёт 120. Легко. Break — ваш друг."</p><p><strong>Пример:</strong><br>Ввод:<br>15<br>42<br>8<br>120<br>Вывод:<br>Всего попыток: 3<br>Максимум: 42<br>Минимум: 8<br>Без капитуляции.<br>Вадим Маликович жмёт 120. Легко. Break — ваш друг.</p>',
+            {'id': 9, 'lesson_id': 4, 'title': 'Вадим Маликович и бесконечный цикл', 'points': 20, 'difficulty': 'hard',
+             'description': '<p>Вадим Маликович проверяет, сколько раз студенты готовы нажимать Enter. Секретный код выхода: 120. Программа считает попытки, максимум, минимум и был ли введён 0.</p><p><strong>Формат ввода:</strong> Целые числа, каждое с новой строки. Число 120 — сигнал остановки.</p><p>Капитуляция — это если хотя бы раз был введён 0. Гарантируется, что до 120 введено хотя бы одно число.</p><p><strong>Формат вывода:</strong> Пять строк:<br>"Всего попыток: N" (не считая 120)<br>"Максимум: X"<br>"Минимум: Y"<br>"Обнаружена капитуляция." или "Без капитуляции."<br>"Вадим Маликович жмёт 120. Легко. Break — ваш друг."</p><p><strong>Пример:</strong><br>Ввод:<br>15<br>42<br>8<br>120<br>Вывод:<br>Всего попыток: 3<br>Максимум: 42<br>Минимум: 8<br>Без капитуляции.<br>Вадим Маликович жмёт 120. Легко. Break — ваш друг.</p>',
              'starter_code': '', 'status': None,
              'tests': [
                  {"input": ['15', '42', '8', '120'],
@@ -318,16 +335,18 @@ def get_tasks_for_lesson(lesson_id):
         ]
     elif lesson_id == 5:
         return [
-            {'id': 1, 'lesson_id': 5, 'title': 'Гласные и согласные', 'points': 10, 'difficulty': 'easy',
-             'description': '<p>Робот проверяет текст и считает, сколько в слове гласных букв. Гласные: а, е, ё, и, о, у, ы, э, ю, я.</p><p><strong>Формат ввода:</strong> Одна строка — слово.</p><p><strong>Формат вывода:</strong> Одно число — количество гласных.</p><p><strong>Пример:</strong><br>Ввод:<br>привет<br>Вывод:<br>2</p>',
+            {'id': 1, 'lesson_id': 5, 'title': 'Гласные и согласные', 'points': 5, 'difficulty': 'easy',
+             'description': '<p>Робот проверяет текст и считает, сколько в слове гласных букв. Гласные: а, е, ё, и, о, у, ы, э, ю, я — и строчные, и заглавные.</p><p><strong>Формат ввода:</strong> Одна строка — слово.</p><p><strong>Формат вывода:</strong> Одно число — количество гласных.</p><p><strong>Пример:</strong><br>Ввод:<br>привет<br>Вывод:<br>2</p>',
              'starter_code': '', 'status': None,
              'tests': [
                  {"input": ['привет'], "expected": ['2']},
                  {"input": ['ааа'], "expected": ['3']},
                  {"input": ['ббб'], "expected": ['0']},
+                 {"input": ['Арбуз'], "expected": ['2']},
+                 {"input": ['ЁЖИК'], "expected": ['2']},
              ]},
 
-            {'id': 2, 'lesson_id': 5, 'title': 'Эхо', 'points': 10, 'difficulty': 'easy',
+            {'id': 2, 'lesson_id': 5, 'title': 'Эхо', 'points': 5, 'difficulty': 'easy',
              'description': '<p>Робот повторяет каждую букву слова дважды.</p><p><strong>Формат ввода:</strong> Одна строка — слово.</p><p><strong>Формат вывода:</strong> Строка, где каждая буква повторена дважды.</p><p><strong>Пример:</strong><br>Ввод:<br>привет<br>Вывод:<br>ппррииввеетт</p>',
              'starter_code': '', 'status': None,
              'tests': [
@@ -336,7 +355,7 @@ def get_tasks_for_lesson(lesson_id):
                  {"input": ['a'], "expected": ['aa']},
              ]},
 
-            {'id': 3, 'lesson_id': 5, 'title': 'Скрытое послание', 'points': 10, 'difficulty': 'easy',
+            {'id': 3, 'lesson_id': 5, 'title': 'Скрытое послание', 'points': 5, 'difficulty': 'easy',
              'description': '<p>Шпион зашифровал сообщение: каждую вторую букву нужно пропустить, а остальные вывести подряд (берём 0-ю, 2-ю, 4-ю...).</p><p><strong>Формат ввода:</strong> Одна строка.</p><p><strong>Формат вывода:</strong> Строка из символов через один.</p><p><strong>Пример:</strong><br>Ввод:<br>привет<br>Вывод:<br>пие</p>',
              'starter_code': '', 'status': None,
              'tests': [
@@ -345,8 +364,8 @@ def get_tasks_for_lesson(lesson_id):
                  {"input": ['a'], "expected": ['a']},
              ]},
 
-            {'id': 4, 'lesson_id': 5, 'title': 'Пирамида из чисел', 'points': 11, 'difficulty': 'medium',
-             'description': '<p>Выведите пирамиду из чисел высотой N. Каждая строка состоит из чисел от 1 до номера строки и обратно.</p><p><strong>Формат ввода:</strong> Одно целое число N.</p><p><strong>Формат вывода:</strong> N строк, образующих числовую пирамиду.</p><p><strong>Пример:</strong><br>Ввод:<br>4<br>Вывод:<br>   1<br>  1 2 1<br> 1 2 3 2 1<br>1 2 3 4 3 2 1</p>',
+            {'id': 4, 'lesson_id': 5, 'title': 'Пирамида из чисел', 'points': 10, 'difficulty': 'medium',
+             'description': '<p>Выведите пирамиду из чисел высотой N. Каждая строка состоит из чисел от 1 до номера строки и обратно.</p><p><strong>Формат ввода:</strong> Одно целое число N.</p><p><strong>Формат вывода:</strong> N строк, образующих числовую пирамиду.</p><p><strong>Пример:</strong><br>Ввод:<br>4<br>Вывод:</p><pre>   1<br>  1 2 1<br> 1 2 3 2 1<br>1 2 3 4 3 2 1</pre><p>Обратите внимание: перед строками стоят пробелы — в строке номер i их N - i штук.</p>',
              'starter_code': '', 'status': None,
              'tests': [
                  {"input": ['4'], "expected": ['   1', '  1 2 1', ' 1 2 3 2 1', '1 2 3 4 3 2 1']},
@@ -354,7 +373,7 @@ def get_tasks_for_lesson(lesson_id):
                  {"input": ['1'], "expected": ['1']},
              ]},
 
-            {'id': 5, 'lesson_id': 5, 'title': 'Сумма нечётных', 'points': 11, 'difficulty': 'medium',
+            {'id': 5, 'lesson_id': 5, 'title': 'Сумма нечётных', 'points': 10, 'difficulty': 'medium',
              'description': '<p>Посчитайте сумму всех нечётных чисел от 1 до N.</p><p><strong>Формат ввода:</strong> Одно целое число N.</p><p><strong>Формат вывода:</strong> Одно число — сумма нечётных.</p><p><strong>Пример:</strong><br>Ввод:<br>5<br>Вывод:<br>9</p>',
              'starter_code': '', 'status': None,
              'tests': [
@@ -363,7 +382,7 @@ def get_tasks_for_lesson(lesson_id):
                  {"input": ['10'], "expected": ['25']},
              ]},
 
-            {'id': 6, 'lesson_id': 5, 'title': 'Таблица умножения', 'points': 11, 'difficulty': 'medium',
+            {'id': 6, 'lesson_id': 5, 'title': 'Таблица умножения', 'points': 10, 'difficulty': 'medium',
              'description': '<p>Выведите таблицу умножения от 1 до N. Числа в строке разделяйте пробелом.</p><p><strong>Формат ввода:</strong> Одно целое число N.</p><p><strong>Формат вывода:</strong> Таблица N×N.</p><p><strong>Пример:</strong><br>Ввод:<br>4<br>Вывод:<br>1 2 3 4<br>2 4 6 8<br>3 6 9 12<br>4 8 12 16</p>',
              'starter_code': '', 'status': None,
              'tests': [
@@ -372,7 +391,7 @@ def get_tasks_for_lesson(lesson_id):
                  {"input": ['1'], "expected": ['1']},
              ]},
 
-            {'id': 7, 'lesson_id': 5, 'title': 'Диагонали квадрата', 'points': 12, 'difficulty': 'hard',
+            {'id': 7, 'lesson_id': 5, 'title': 'Диагонали квадрата', 'points': 15, 'difficulty': 'hard',
              'description': '<p>Нарисуйте квадрат N×N, где на главной и побочной диагоналях — #, а в остальных местах — . (точка). Символы разделены пробелом.</p><p><strong>Формат ввода:</strong> Одно целое число N.</p><p><strong>Формат вывода:</strong> Квадрат N×N с диагоналями.</p><p><strong>Пример:</strong><br>Ввод:<br>5<br>Вывод:<br># . . . #<br>. # . # .<br>. . # . .<br>. # . # .<br># . . . #</p>',
              'starter_code': '', 'status': None,
              'tests': [
@@ -381,7 +400,7 @@ def get_tasks_for_lesson(lesson_id):
                  {"input": ['1'], "expected": ['#']},
              ]},
 
-            {'id': 8, 'lesson_id': 5, 'title': 'Простые числа', 'points': 12, 'difficulty': 'hard',
+            {'id': 8, 'lesson_id': 5, 'title': 'Простые числа', 'points': 15, 'difficulty': 'hard',
              'description': '<p>Выведите все простые числа от 2 до N через пробел. Простое число — это число, которое делится только на 1 и на само себя.</p><p><strong>Формат ввода:</strong> Одно целое число N.</p><p><strong>Формат вывода:</strong> Простые числа через пробел.</p><p><strong>Пример 1:</strong><br>Ввод:<br>20<br>Вывод:<br>2 3 5 7 11 13 17 19</p><p><strong>Пример 2:</strong><br>Ввод:<br>10<br>Вывод:<br>2 3 5 7</p>',
              'starter_code': '', 'status': None,
              'tests': [
@@ -390,9 +409,9 @@ def get_tasks_for_lesson(lesson_id):
                  {"input": ['2'], "expected": ['2']},
              ]},
 
-            {'id': 9, 'lesson_id': 5, 'title': 'Вадим Маликович и восстание принтеров', 'points': 12,
+            {'id': 9, 'lesson_id': 5, 'title': 'Вадим Маликович и восстание принтеров', 'points': 20,
              'difficulty': 'hard',
-             'description': '<p>Вадим Маликович обнаружил, что все 5 принтеров взбесились. Он проверяет по 4 отчёта от каждого. Если встречает "принтер" — выключает этот принтер. Если "бесконечный" — пропускает отчёт. Блоки разделяются строкой NEXT_PRINTER.</p><p><strong>Формат ввода:</strong> 5 блоков, каждый блок — отчёты одного принтера. Блоки разделяются строкой NEXT_PRINTER.</p><p><strong>Формат вывода:</strong> Для каждого выключенного принтера — "Принтер №X выключен.". Затем итоги: всего прочитано, выключено принтеров, лучший принтер, и фраза "И да, я жму 120. Легко."</p><p><strong>Пример:</strong><br>Ввод:<br>Отчёт 1.1<br>бесконечный<br>Отчёт 1.2<br>Отчёт 1.3<br>NEXT_PRINTER<br>Отчёт 2.1<br>принтер<br>Отчёт 2.2<br>Отчёт 2.3<br>NEXT_PRINTER<br>Отчёт 3.1<br>Отчёт 3.2<br>Отчёт 3.3<br>Отчёт 3.4<br>NEXT_PRINTER<br>Отчёт 4.1<br>бесконечный<br>отчёт 4.2<br>бесконечный<br>NEXT_PRINTER<br>Отчёт 5.1<br>Отчёт 5.2<br>принтер<br>Отчёт 5.3<br>Вывод:<br>Принтер №2 выключен.<br>Принтер №5 выключен.<br>Всего прочитано отчётов: 12<br>Выключено принтеров: 2<br>Лучший принтер: №3<br>И да, я жму 120. Легко.</p>',
+             'description': '<p>Вадим Маликович обнаружил, что все 5 принтеров взбесились. От каждого принтера пришло ровно 4 строки, и Вадим Маликович читает их по порядку:</p><ul><li>строка <b>принтер</b> — принтер выключается: выведите "Принтер №X выключен." (X — номер принтера от 1 до 5). Оставшиеся строки этого принтера он уже не читает, но <b>их всё равно нужно считать через input()</b>, иначе вы начнёте читать чужие отчёты;</li><li>строка <b>бесконечный</b> — отчёт пропускается и не считается прочитанным;</li><li>любая другая строка — обычный отчёт, он считается прочитанным.</li></ul><p><b>Лучший принтер</b> — тот, у которого прочитано больше всего отчётов (выключенные принтеры тоже участвуют). Если таких несколько — с меньшим номером. Если не прочитано ни одного отчёта — лучшего принтера нет.</p><p><strong>Формат ввода:</strong> 5 блоков по 4 строки. Между блоками — строка NEXT_PRINTER (после пятого блока её нет).</p><p><strong>Формат вывода:</strong> Сначала строки о выключенных принтерах (по порядку номеров), затем:<br>"Всего прочитано отчётов: N"<br>"Выключено принтеров: K"<br>"Лучший принтер: №X" или "Лучший принтер: нет"<br>"И да, я жму 120. Легко."</p><p><strong>Пример:</strong><br>Ввод:<br>Отчёт 1.1<br>бесконечный<br>Отчёт 1.2<br>Отчёт 1.3<br>NEXT_PRINTER<br>Отчёт 2.1<br>принтер<br>Отчёт 2.2<br>Отчёт 2.3<br>NEXT_PRINTER<br>Отчёт 3.1<br>Отчёт 3.2<br>Отчёт 3.3<br>Отчёт 3.4<br>NEXT_PRINTER<br>Отчёт 4.1<br>бесконечный<br>отчёт 4.2<br>бесконечный<br>NEXT_PRINTER<br>Отчёт 5.1<br>Отчёт 5.2<br>принтер<br>Отчёт 5.3<br>Вывод:<br>Принтер №2 выключен.<br>Принтер №5 выключен.<br>Всего прочитано отчётов: 12<br>Выключено принтеров: 2<br>Лучший принтер: №3<br>И да, я жму 120. Легко.</p>',
              'starter_code': '', 'status': None,
              'tests': [
                  {"input": [
@@ -453,20 +472,40 @@ def get_tasks_for_lesson(lesson_id):
                          'Лучший принтер: нет',
                          'И да, я жму 120. Легко.'
                      ]},
+                 # ничья: у №2 и №4 по 3 отчёта — побеждает меньший номер; у выключенного №5 отчёты тоже считаются
+                 {"input": [
+                     'бесконечный', 'бесконечный', 'Отчёт 1.1', 'бесконечный',
+                     'NEXT_PRINTER',
+                     'Отчёт 2.1', 'Отчёт 2.2', 'бесконечный', 'Отчёт 2.3',
+                     'NEXT_PRINTER',
+                     'бесконечный', 'бесконечный', 'бесконечный', 'бесконечный',
+                     'NEXT_PRINTER',
+                     'Отчёт 4.1', 'Отчёт 4.2', 'Отчёт 4.3', 'бесконечный',
+                     'NEXT_PRINTER',
+                     'Отчёт 5.1', 'Отчёт 5.2', 'принтер', 'принтер'
+                 ],
+                     "expected": [
+                         'Принтер №5 выключен.',
+                         'Всего прочитано отчётов: 9',
+                         'Выключено принтеров: 1',
+                         'Лучший принтер: №2',
+                         'И да, я жму 120. Легко.'
+                     ]},
              ]},
         ]
     elif lesson_id == 6:
         return [
-            {'id': 1, 'lesson_id': 6, 'title': 'Шпионский пароль', 'points': 10, 'difficulty': 'easy',
+            {'id': 1, 'lesson_id': 6, 'title': 'Шпионский пароль', 'points': 5, 'difficulty': 'easy',
              'description': '<p>Шпион передаёт пароль, который состоит из первого и последнего символа кодовой фразы.</p><p><strong>Формат ввода:</strong> Одна строка — кодовая фраза.</p><p><strong>Формат вывода:</strong> Два символа подряд — пароль.</p><p><strong>Пример:</strong><br>Ввод:<br>пингвин<br>Вывод:<br>пн</p>',
              'starter_code': '', 'status': None,
              'tests': [
                  {"input": ['пингвин'], "expected": ['пн']},
                  {"input": ['привет'], "expected": ['пт']},
                  {"input": ['а'], "expected": ['аа']},
+                 {"input": ['Код 007'], "expected": ['К7']},
              ]},
 
-            {'id': 2, 'lesson_id': 6, 'title': 'Ленивый попугай', 'points': 10, 'difficulty': 'easy',
+            {'id': 2, 'lesson_id': 6, 'title': 'Ленивый попугай', 'points': 5, 'difficulty': 'easy',
              'description': '<p>Попугай Кеша ленится учить новые слова и просто повторяет то, что сказал хозяин, но 4 раза подряд.</p><p><strong>Формат ввода:</strong> Одна строка — слово.</p><p><strong>Формат вывода:</strong> Строка, повторённая 4 раза.</p><p><strong>Пример:</strong><br>Ввод:<br>Кеша<br>Вывод:<br>КешаКешаКешаКеша</p>',
              'starter_code': '', 'status': None,
              'tests': [
@@ -475,209 +514,256 @@ def get_tasks_for_lesson(lesson_id):
                  {"input": ['a'], "expected": ['aaaa']},
              ]},
 
-            {'id': 3, 'lesson_id': 6, 'title': 'Разделитель тысяч', 'points': 10, 'difficulty': 'easy',
-             'description': '<p>Напишите программу, которая принимает строку из цифр и вставляет пробелы каждые 3 цифры справа налево.</p><p><strong>Формат ввода:</strong> Одна строка из цифр.</p><p><strong>Формат вывода:</strong> Строка с пробелами между тройками цифр.</p><p><strong>Пример 1:</strong><br>Ввод:<br>1234567890<br>Вывод:<br>1 234 567 890</p><p><strong>Пример 2:</strong><br>Ввод:<br>12345<br>Вывод:<br>12 345</p>',
+            {'id': 3, 'lesson_id': 6, 'title': 'Номер карты', 'points': 5, 'difficulty': 'easy',
+             'description': '<p>Банковское приложение не показывает номер карты целиком: видны только последние 4 цифры, а остальные три группы заменены звёздочками.</p><p><strong>Формат ввода:</strong> Строка из 16 цифр — номер карты.</p><p><strong>Формат вывода:</strong> Строка вида "**** **** **** XXXX", где XXXX — последние 4 цифры.</p><p><strong>Пример:</strong><br>Ввод:<br>1234567812345678<br>Вывод:<br>**** **** **** 5678</p>',
              'starter_code': '', 'status': None,
              'tests': [
-                 {"input": ['1234567890'], "expected": ['1 234 567 890']},
-                 {"input": ['12345'], "expected": ['12 345']},
-                 {"input": ['123'], "expected": ['123']},
+                 {"input": ['1234567812345678'], "expected": ['**** **** **** 5678']},
+                 {"input": ['0000111122223333'], "expected": ['**** **** **** 3333']},
+                 {"input": ['4276550012340001'], "expected": ['**** **** **** 0001']},
              ]},
 
-            {'id': 4, 'lesson_id': 6, 'title': 'Символы в обратном порядке через два', 'points': 11,
+            {'id': 4, 'lesson_id': 6, 'title': 'Символы в обратном порядке через два', 'points': 10,
              'difficulty': 'medium',
-             'description': '<p>Выведите символы строки в обратном порядке, пропуская каждые два символа (берёте каждый третий с конца).</p><p><strong>Формат ввода:</strong> Одна строка.</p><p><strong>Формат вывода:</strong> Строка из символов.</p><p><strong>Пример:</strong><br>Ввод:<br>abcdefghijk<br>Вывод:<br>kheb</p>',
+             'description': '<p>Выведите символы строки в обратном порядке, пропуская каждые два символа (берёте каждый третий с конца, начиная с последнего).</p><p><strong>Формат ввода:</strong> Одна строка.</p><p><strong>Формат вывода:</strong> Строка из символов.</p><p><strong>Пример:</strong><br>Ввод:<br>abcdefghijk<br>Вывод:<br>kheb</p>',
              'starter_code': '', 'status': None,
              'tests': [
                  {"input": ['abcdefghijk'], "expected": ['kheb']},
                  {"input": ['abcdef'], "expected": ['fc']},
                  {"input": ['abc'], "expected": ['c']},
+                 {"input": ['ab'], "expected": ['b']},
              ]},
 
-            {'id': 5, 'lesson_id': 6, 'title': 'Сравнение половин', 'points': 11, 'difficulty': 'medium',
-             'description': '<p>Разделите строку пополам (если нечётная длина — середина не учитывается) и сравните левую половину с перевёрнутой правой. Если равны — "Симметричные", иначе — "Несимметричные".</p><p><strong>Формат ввода:</strong> Одна строка.</p><p><strong>Формат вывода:</strong> "Симметричные" или "Несимметричные".</p><p><strong>Пример 1:</strong><br>Ввод:<br>абвгвба<br>Вывод:<br>Симметричные</p><p><strong>Пример 2:</strong><br>Ввод:<br>привет<br>Вывод:<br>Несимметричные</p>',
+            {'id': 5, 'lesson_id': 6, 'title': 'Сравнение половин', 'points': 10, 'difficulty': 'medium',
+             'description': '<p>Разделите строку пополам (если длина нечётная — средний символ не учитывается) и сравните левую половину с перевёрнутой правой. Если равны — "Симметричные", иначе — "Несимметричные".</p><p><strong>Формат ввода:</strong> Одна строка.</p><p><strong>Формат вывода:</strong> "Симметричные" или "Несимметричные".</p><p><strong>Пример 1:</strong><br>Ввод:<br>абвгвба<br>Вывод:<br>Симметричные</p><p><strong>Пример 2:</strong><br>Ввод:<br>привет<br>Вывод:<br>Несимметричные</p>',
              'starter_code': '', 'status': None,
              'tests': [
                  {"input": ['абвгвба'], "expected": ['Симметричные']},
                  {"input": ['привет'], "expected": ['Несимметричные']},
                  {"input": ['abcba'], "expected": ['Симметричные']},
+                 {"input": ['abba'], "expected": ['Симметричные']},
+                 {"input": ['abca'], "expected": ['Несимметричные']},
              ]},
 
-            {'id': 6, 'lesson_id': 6, 'title': 'Самая длинная подстрока без повторений', 'points': 11,
-             'difficulty': 'medium',
-             'description': '<p>Найдите длину самой длинной подстроки, в которой все символы уникальны.</p><p><strong>Формат ввода:</strong> Одна строка.</p><p><strong>Формат вывода:</strong> Одно число — длина подстроки.</p><p><strong>Пример 1:</strong><br>Ввод:<br>abcabcbb<br>Вывод:<br>3</p><p><strong>Пример 2:</strong><br>Ввод:<br>bbbbb<br>Вывод:<br>1</p>',
+            {'id': 6, 'lesson_id': 6, 'title': 'Перестановка половин', 'points': 10, 'difficulty': 'medium',
+             'description': '<p>Поменяйте местами левую и правую половины строки. Если длина нечётная, средний символ остаётся посередине.</p><p><strong>Формат ввода:</strong> Одна строка.</p><p><strong>Формат вывода:</strong> Строка, в которой половины поменялись местами.</p><p><strong>Пример 1:</strong><br>Ввод:<br>abcdef<br>Вывод:<br>defabc</p><p><strong>Пример 2:</strong><br>Ввод:<br>abcde<br>Вывод:<br>decab</p>',
              'starter_code': '', 'status': None,
              'tests': [
-                 {"input": ['abcabcbb'], "expected": ['3']},
-                 {"input": ['bbbbb'], "expected": ['1']},
-                 {"input": ['pwwkew'], "expected": ['3']},
+                 {"input": ['abcdef'], "expected": ['defabc']},
+                 {"input": ['abcde'], "expected": ['decab']},
+                 {"input": ['привет'], "expected": ['ветпри']},
+                 {"input": ['ab'], "expected": ['ba']},
+                 {"input": ['a'], "expected": ['a']},
              ]},
 
-            {'id': 7, 'lesson_id': 6, 'title': 'Римские цифры в арабские', 'points': 12, 'difficulty': 'hard',
-             'description': '<p>Переведите римское число (до 3999) в арабское.</p><p><strong>Формат ввода:</strong> Одна строка — римское число.</p><p><strong>Формат вывода:</strong> Одно целое число.</p><p><strong>Пример 1:</strong><br>Ввод:<br>XIV<br>Вывод:<br>14</p><p><strong>Пример 2:</strong><br>Ввод:<br>MCMXCIV<br>Вывод:<br>1994</p>',
+            {'id': 7, 'lesson_id': 6, 'title': 'Разделитель тысяч', 'points': 15, 'difficulty': 'hard',
+             'description': '<p>Напишите программу, которая принимает строку из цифр и вставляет пробелы между группами по 3 цифры, считая справа налево.</p><p><strong>Формат ввода:</strong> Одна строка из цифр.</p><p><strong>Формат вывода:</strong> Строка с пробелами между тройками цифр.</p><p><strong>Пример 1:</strong><br>Ввод:<br>1234567890<br>Вывод:<br>1 234 567 890</p><p><strong>Пример 2:</strong><br>Ввод:<br>12345<br>Вывод:<br>12 345</p>',
              'starter_code': '', 'status': None,
              'tests': [
-                 {"input": ['XIV'], "expected": ['14']},
-                 {"input": ['MCMXCIV'], "expected": ['1994']},
-                 {"input": ['III'], "expected": ['3']},
+                 {"input": ['1234567890'], "expected": ['1 234 567 890']},
+                 {"input": ['12345'], "expected": ['12 345']},
+                 {"input": ['123'], "expected": ['123']},
+                 {"input": ['123456'], "expected": ['123 456']},
+                 {"input": ['7'], "expected": ['7']},
              ]},
 
-            {'id': 8, 'lesson_id': 6, 'title': 'Самое длинное слово', 'points': 12, 'difficulty': 'hard',
-             'description': '<p>Найдите самое длинное слово в строке. Слова разделены пробелами. Если слов несколько — выведите первое по порядку.</p><p><strong>Формат ввода:</strong> Одна строка.</p><p><strong>Формат вывода:</strong> Самое длинное слово.</p><p><strong>Пример 1:</strong><br>Ввод:<br>привет мир программирование<br>Вывод:<br>программирование</p><p><strong>Пример 2:</strong><br>Ввод:<br>a bb ccc dddd<br>Вывод:<br>dddd</p><p><strong>Пример 3:</strong><br>Ввод:<br>один два три<br>Вывод:<br>один</p>',
+            {'id': 8, 'lesson_id': 6, 'title': 'Самое длинное слово', 'points': 15, 'difficulty': 'hard',
+             'description': '<p>Найдите самое длинное слово в строке. Слова разделены одиночными пробелами. Если таких слов несколько — выведите первое по порядку.</p><p><b>Подсказка:</b> пройдите по строке циклом for и собирайте текущее слово по буквам, пока не встретите пробел.</p><p><strong>Формат ввода:</strong> Одна строка.</p><p><strong>Формат вывода:</strong> Самое длинное слово.</p><p><strong>Пример 1:</strong><br>Ввод:<br>привет мир программирование<br>Вывод:<br>программирование</p><p><strong>Пример 2:</strong><br>Ввод:<br>один два три<br>Вывод:<br>один</p>',
              'starter_code': '', 'status': None,
              'tests': [
                  {"input": ['привет мир программирование'], "expected": ['программирование']},
                  {"input": ['a bb ccc dddd'], "expected": ['dddd']},
                  {"input": ['один два три'], "expected": ['один']},
+                 {"input": ['слово'], "expected": ['слово']},
+                 {"input": ['кот бегемот и жираф'], "expected": ['бегемот']},
              ]},
 
-            {'id': 9, 'lesson_id': 6, 'title': 'Вадим Маликович и шифр подмазавшегося студента', 'points': 12,
+            {'id': 9, 'lesson_id': 6, 'title': 'Вадим Маликович и шифр подмазавшегося студента', 'points': 20,
              'difficulty': 'hard',
-             'description': '<p>Студент зашифровал комплимент. Каждую цифру на чётном индексе заменил на текст (0→ноль, 1→один, ... 9→девять). Если есть "120" — "Вадим Маликович жмёт 120! Легко!". Если "принтер" — "Принтер? Опять?!". Иначе расшифрованная строка.</p><p><strong>Формат ввода:</strong> Одна строка.</p><p><strong>Формат вывода:</strong> Расшифрованная строка или сообщение.</p><p><strong>Пример 1:</strong><br>Ввод:<br>Я поднял 1два0 кг<br>Вывод:<br>Вадим Маликович жмёт 120! Легко! Подмазаться не вышло.</p><p><strong>Пример 2:</strong><br>Ввод:<br>У меня 2 яблока и 3 груши<br>Вывод:<br>У меня 2 яблока и три груши</p><p><strong>Пример 3:</strong><br>Ввод:<br>Код с принтер и 2 три<br>Вывод:<br>Принтер? Опять?! Всё, хватит.</p>',
+             'description': '<p>Студент прислал Вадиму Маликовичу зашифрованный комплимент. Шифр такой: каждый символ сообщения заменён на <b>следующий</b> символ таблицы Юникода (код больше на 1), а потом вся строка записана <b>задом наперёд</b>.</p><p>Расшифруйте сообщение и ответьте:</p><ul><li>если в расшифровке есть "120" — "Вадим Маликович жмёт 120! Легко! Подмазаться не вышло.";</li><li>иначе, если в ней есть слово "принтер" (строчными буквами) — "Принтер? Опять?! Всё, хватит.";</li><li>иначе — выведите расшифрованное сообщение.</li></ul><p><strong>Формат ввода:</strong> Одна строка — шифровка.</p><p><strong>Формат вывода:</strong> Одна строка.</p><p><strong>Пример 1:</strong><br>Ввод:<br>&quot;лпсф!би!пвйтбрТ<br>Вывод:<br>Спасибо за урок!</p><p><strong>Пример 2:</strong><br>Ввод:<br>дл!132!мбзьг!а<br>Вывод:<br>Вадим Маликович жмёт 120! Легко! Подмазаться не вышло.</p>',
              'starter_code': '', 'status': None,
              'tests': [
-                 {"input": ['Я поднял 1два0 кг'],
-                  "expected": ['Вадим Маликович жмёт 120! Легко! Подмазаться не вышло.']},
-                 {"input": ['У меня 2 яблока и 3 груши'], "expected": ['У меня 2 яблока и три груши']},
-                 {"input": ['Код с принтер и 2 три'], "expected": ['Принтер? Опять?! Всё, хватит.']},
+                 {"input": ['"лпсф!би!пвйтбрТ'], "expected": ['Спасибо за урок!']},
+                 {"input": ['дл!132!мбзьг!а'], "expected": ['Вадим Маликович жмёт 120! Легко! Подмазаться не вышло.']},
+                 {"input": ['эмжубгбепржср!кйщшфм!ьГ'], "expected": ['Вы лучший преподаватель']},
+                 {"input": ['обнпмт!бгпот!сжуойср!щбГ'], "expected": ['Принтер? Опять?! Всё, хватит.']},
+                 {"input": ['132!мбзьг!сжуойсР'], "expected": ['Вадим Маликович жмёт 120! Легко! Подмазаться не вышло.']},
              ]},
         ]
     elif lesson_id == 7:
         return [
-            {'id': 1, 'lesson_id': 7, 'title': 'Список покупок', 'points': 10, 'difficulty': 'easy',
-             'description': '<p>Сначала получите от пользователя три строки (каждая с новой строки) — это названия товаров. Сохраните их в список. Потом выведите второй элемент этого списка (нумерация с нуля, то есть индекс 1).</p><p><strong>Формат ввода:</strong> Три строки с названиями товаров.</p><p><strong>Формат вывода:</strong> Второй товар.</p>',
+            {'id': 1, 'lesson_id': 7, 'title': 'Список покупок', 'points': 5, 'difficulty': 'easy',
+             'description': '<p>Сначала получите от пользователя три строки (каждая с новой строки) — это названия товаров. Сохраните их в список. Потом выведите второй элемент этого списка (нумерация с нуля, то есть индекс 1).</p><p><strong>Формат ввода:</strong> Три строки с названиями товаров.</p><p><strong>Формат вывода:</strong> Второй товар.</p><p><strong>Пример:</strong><br>Ввод:<br>Хлеб<br>Молоко<br>Сыр<br>Вывод:<br>Молоко</p>',
              'starter_code': '', 'status': None,
              'tests': [
                  {"input": ['Хлеб', 'Молоко', 'Сыр'], "expected": ['Молоко']},
+                 {"input": ['Яблоки', 'Груши', 'Сливы'], "expected": ['Груши']},
+                 {"input": ['a', 'b', 'c'], "expected": ['b']},
              ]},
 
-            {'id': 2, 'lesson_id': 7, 'title': 'Сумма элементов', 'points': 10, 'difficulty': 'easy',
-             'description': '<p>Пользователь вводит пять целых чисел, каждое с новой строки. Сначала считайте эти числа и положите их в список. Затем с помощью цикла for найдите сумму всех элементов списка и выведите её.</p><p><strong>Формат ввода:</strong> Пять целых чисел, каждое с новой строки.</p><p><strong>Формат вывода:</strong> Одно число — сумма.</p>',
+            {'id': 2, 'lesson_id': 7, 'title': 'Сумма элементов', 'points': 5, 'difficulty': 'easy',
+             'description': '<p>Пользователь вводит пять целых чисел, каждое с новой строки. Сначала считайте эти числа и положите их в список. Затем с помощью цикла for найдите сумму всех элементов списка и выведите её.</p><p><strong>Формат ввода:</strong> Пять целых чисел, каждое с новой строки.</p><p><strong>Формат вывода:</strong> Одно число — сумма.</p><p><strong>Пример:</strong><br>Ввод:<br>1<br>2<br>3<br>4<br>5<br>Вывод:<br>15</p>',
              'starter_code': '', 'status': None,
              'tests': [
                  {"input": ['1', '2', '3', '4', '5'], "expected": ['15']},
+                 {"input": ['-1', '-2', '-3', '-4', '-5'], "expected": ['-15']},
+                 {"input": ['100', '0', '0', '0', '7'], "expected": ['107']},
              ]},
 
-            {'id': 3, 'lesson_id': 7, 'title': 'Первый и последний', 'points': 10, 'difficulty': 'easy',
-             'description': '<p>Пользователь вводит одну строку, содержащую несколько слов, разделённых пробелами. Сначала прочитайте эту строку, затем с помощью split превратите её в список слов. Выведите первый и последний элементы этого списка через пробел.</p><p><strong>Формат ввода:</strong> Строка со словами через пробел.</p><p><strong>Формат вывода:</strong> Первое и последнее слово через пробел.</p>',
+            {'id': 3, 'lesson_id': 7, 'title': 'Первый и последний', 'points': 5, 'difficulty': 'easy',
+             'description': '<p>Пользователь вводит одну строку, содержащую несколько слов, разделённых пробелами. Сначала прочитайте эту строку, затем с помощью split() превратите её в список слов. Выведите первый и последний элементы этого списка через пробел.</p><p><strong>Формат ввода:</strong> Строка со словами через пробел.</p><p><strong>Формат вывода:</strong> Первое и последнее слово через пробел.</p><p><strong>Пример:</strong><br>Ввод:<br>я люблю питон<br>Вывод:<br>я питон</p>',
              'starter_code': '', 'status': None,
              'tests': [
                  {"input": ['я люблю питон'], "expected": ['я питон']},
+                 {"input": ['один два три четыре'], "expected": ['один четыре']},
+                 {"input": ['привет'], "expected": ['привет привет']},
              ]},
 
-            {'id': 4, 'lesson_id': 7, 'title': 'Только четные', 'points': 11, 'difficulty': 'medium',
-             'description': '<p>Пользователь сначала вводит число N — количество элементов, а затем N целых чисел (каждое с новой строки). Прочитайте все числа, сохраните их в список. Потом создайте новый список, в который попадут только чётные числа. Выведите все чётные числа через пробел.</p><p><strong>Формат ввода:</strong> Число N, затем N чисел.</p><p><strong>Формат вывода:</strong> Чётные числа через пробел.</p>',
+            {'id': 4, 'lesson_id': 7, 'title': 'Только чётные', 'points': 10, 'difficulty': 'medium',
+             'description': '<p>Пользователь сначала вводит число N — количество элементов, а затем N целых чисел (каждое с новой строки). Прочитайте все числа, сохраните их в список. Потом создайте новый список, в который попадут только чётные числа. Выведите все чётные числа через пробел в том же порядке. Если чётных чисел нет — выведите "Нет чётных".</p><p><strong>Формат ввода:</strong> Число N, затем N чисел.</p><p><strong>Формат вывода:</strong> Чётные числа через пробел или "Нет чётных".</p><p><strong>Пример:</strong><br>Ввод:<br>4<br>1<br>2<br>3<br>4<br>Вывод:<br>2 4</p>',
              'starter_code': '', 'status': None,
              'tests': [
                  {"input": ['4', '1', '2', '3', '4'], "expected": ['2 4']},
+                 {"input": ['3', '1', '3', '5'], "expected": ['Нет чётных']},
+                 {"input": ['5', '-2', '0', '7', '10', '11'], "expected": ['-2 0 10']},
              ]},
 
-            {'id': 5, 'lesson_id': 7, 'title': 'Поиск в списке', 'points': 11, 'difficulty': 'medium',
-             'description': '<p>Пользователь вводит одну строку с числами, разделёнными пробелами. Сначала преобразуйте эту строку в список чисел. Затем пользователь вводит число X. Если X есть в списке, выведите его индекс (первый найденный). Если нет — выведите "Не нашел".</p><p><strong>Формат ввода:</strong> Строка с числами через пробел, затем число X.</p><p><strong>Формат вывода:</strong> Индекс элемента или "Не нашел".</p>',
+            {'id': 5, 'lesson_id': 7, 'title': 'Поиск в списке', 'points': 10, 'difficulty': 'medium',
+             'description': '<p>Пользователь вводит одну строку с целыми числами, разделёнными пробелами. Преобразуйте её в список чисел. Затем пользователь вводит число X. Если X есть в списке, выведите индекс его <b>первого</b> вхождения. Если нет — выведите "Не нашел".</p><p><strong>Формат ввода:</strong> Строка с числами через пробел, затем число X.</p><p><strong>Формат вывода:</strong> Индекс элемента или "Не нашел".</p><p><strong>Пример:</strong><br>Ввод:<br>1 5 8 10<br>8<br>Вывод:<br>2</p>',
              'starter_code': '', 'status': None,
              'tests': [
                  {"input": ['1 5 8 10', '8'], "expected": ['2']},
                  {"input": ['1 5 8 10', '3'], "expected": ['Не нашел']},
+                 {"input": ['5 5 5', '5'], "expected": ['0']},
+                 {"input": ['-1 2 -3', '-3'], "expected": ['2']},
              ]},
 
-            {'id': 6, 'lesson_id': 7, 'title': 'Средний балл', 'points': 11, 'difficulty': 'medium',
-             'description': '<p>Пользователь вводит строку с оценками через пробел. Считайте эту строку, превратите в список чисел. Найдите среднее арифметическое всех оценок и выведите его, округлив до целого числа (используйте round).</p><p><strong>Формат ввода:</strong> Числа через пробел.</p><p><strong>Формат вывода:</strong> Одно целое число — средний балл.</p>',
+            {'id': 6, 'lesson_id': 7, 'title': 'Средний балл', 'points': 10, 'difficulty': 'medium',
+             'description': '<p>Пользователь вводит строку с оценками через пробел. Считайте эту строку, превратите в список чисел. Найдите среднее арифметическое всех оценок и выведите его, округлив до целого числа функцией round().</p><p><strong>Формат ввода:</strong> Оценки через пробел.</p><p><strong>Формат вывода:</strong> Одно целое число — средний балл.</p><p><strong>Пример:</strong><br>Ввод:<br>5 5 4<br>Вывод:<br>5</p>',
              'starter_code': '', 'status': None,
              'tests': [
+                 {"input": ['5 5 4'], "expected": ['5']},
                  {"input": ['4 5 3 4'], "expected": ['4']},
+                 {"input": ['3 3 3 4'], "expected": ['3']},
+                 {"input": ['2'], "expected": ['2']},
              ]},
 
-            {'id': 7, 'lesson_id': 7, 'title': 'Разворот без среза', 'points': 12, 'difficulty': 'hard',
-             'description': '<p>Пользователь вводит строку с элементами через пробел. Превратите её в список. Используя цикл (не срез [::-1]), разверните список задом наперёд и выведите элементы в обратном порядке через пробел.</p><p><strong>Формат ввода:</strong> Элементы через пробел.</p><p><strong>Формат вывода:</strong> Элементы в обратном порядке через пробел.</p>',
+            {'id': 7, 'lesson_id': 7, 'title': 'Разворот без среза', 'points': 15, 'difficulty': 'hard',
+             'description': '<p>Пользователь вводит строку с элементами через пробел. Превратите её в список. Используя цикл (не срез [::-1]), соберите новый список с элементами в обратном порядке и выведите их через пробел.</p><p><strong>Формат ввода:</strong> Элементы через пробел.</p><p><strong>Формат вывода:</strong> Элементы в обратном порядке через пробел.</p><p><strong>Пример:</strong><br>Ввод:<br>1 2 3<br>Вывод:<br>3 2 1</p>',
              'starter_code': '', 'status': None,
              'tests': [
                  {"input": ['1 2 3'], "expected": ['3 2 1']},
+                 {"input": ['a b c d'], "expected": ['d c b a']},
+                 {"input": ['кот пёс'], "expected": ['пёс кот']},
+                 {"input": ['x'], "expected": ['x']},
              ]},
 
-            {'id': 8, 'lesson_id': 7, 'title': 'Уникальные элементы', 'points': 12, 'difficulty': 'hard',
-             'description': '<p>Пользователь вводит строку с числами через пробел. Создайте из неё список. Затем найдите и выведите через пробел только те элементы, которые встречаются в списке ровно один раз.</p><p><strong>Формат ввода:</strong> Числа через пробел.</p><p><strong>Формат вывода:</strong> Уникальные числа через пробел.</p>',
+            {'id': 8, 'lesson_id': 7, 'title': 'Уникальные элементы', 'points': 15, 'difficulty': 'hard',
+             'description': '<p>Пользователь вводит строку с числами через пробел. Создайте из неё список. Выведите через пробел только те элементы, которые встречаются в списке ровно один раз, в том порядке, в каком они стоят в списке. Если таких нет — выведите "Нет уникальных".</p><p><strong>Формат ввода:</strong> Числа через пробел.</p><p><strong>Формат вывода:</strong> Уникальные числа через пробел или "Нет уникальных".</p><p><strong>Пример:</strong><br>Ввод:<br>1 2 2 3 4 4<br>Вывод:<br>1 3</p>',
              'starter_code': '', 'status': None,
              'tests': [
                  {"input": ['1 2 2 3 4 4'], "expected": ['1 3']},
+                 {"input": ['5 5 6 6'], "expected": ['Нет уникальных']},
+                 {"input": ['3 1 3 2'], "expected": ['1 2']},
+                 {"input": ['7'], "expected": ['7']},
              ]},
 
-            {'id': 9, 'lesson_id': 7, 'title': 'Вадим Маликович и воксельный мир', 'points': 12, 'difficulty': 'hard',
-             'description': '<p>Сначала пользователь вводит число N — количество блоков. Затем N строк, каждая из которых содержит три числа через пробел: координаты x, y, z блока. Соберите все блоки в список (каждый блок — тоже список из трёх чисел). Если координата y блока отрицательная, блок считается подземным. Подсчитайте количество подземных блоков и выведите в формате "Подземных блоков: K".</p><p><strong>Формат ввода:</strong> Число N, затем N строк вида "x y z".</p><p><strong>Формат вывода:</strong> "Подземных блоков: K".</p>',
+            {'id': 9, 'lesson_id': 7, 'title': 'Вадим Маликович и воксельный мир', 'points': 20, 'difficulty': 'hard',
+             'description': '<p>Сначала пользователь вводит число N — количество блоков. Затем N строк, каждая из которых содержит три целых числа через пробел: координаты x, y, z блока. Соберите все блоки в список (каждый блок — тоже список из трёх чисел). Если координата y блока отрицательная (меньше нуля), блок считается подземным. Подсчитайте количество подземных блоков и выведите в формате "Подземных блоков: K".</p><p><strong>Формат ввода:</strong> Число N, затем N строк вида "x y z".</p><p><strong>Формат вывода:</strong> "Подземных блоков: K".</p><p><strong>Пример:</strong><br>Ввод:<br>3<br>10 5 10<br>10 -2 10<br>0 -5 0<br>Вывод:<br>Подземных блоков: 2</p>',
              'starter_code': '', 'status': None,
              'tests': [
                  {"input": ['3', '10 5 10', '10 -2 10', '0 -5 0'], "expected": ['Подземных блоков: 2']},
+                 {"input": ['2', '1 1 1', '2 0 2'], "expected": ['Подземных блоков: 0']},
+                 {"input": ['4', '0 -1 0', '-5 10 -5', '1 0 -1', '-3 -3 -3'], "expected": ['Подземных блоков: 2']},
+                 {"input": ['1', '0 -1 0'], "expected": ['Подземных блоков: 1']},
              ]},
         ]
     elif lesson_id == 8:
         return [
-            {'id': 1, 'lesson_id': 8, 'title': 'Нормализация логина', 'points': 10, 'difficulty': 'easy',
-             'description': '<p>Пользователь вводит строку, в которой могут быть лишние пробелы по краям. Считайте эту строку, удалите пробелы в начале и в конце (strip), приведите все символы к нижнему регистру (lower). Выведите очищенную строку.</p><p><strong>Формат ввода:</strong> Одна строка.</p><p><strong>Формат вывода:</strong> Очищенная строка в нижнем регистре.</p>',
+            {'id': 1, 'lesson_id': 8, 'title': 'Нормализация логина', 'points': 5, 'difficulty': 'easy',
+             'description': '<p>Пользователь вводит строку, в которой могут быть лишние пробелы по краям. Считайте эту строку, удалите пробелы в начале и в конце (strip), приведите все символы к нижнему регистру (lower). Выведите очищенную строку.</p><p><strong>Формат ввода:</strong> Одна строка.</p><p><strong>Формат вывода:</strong> Очищенная строка в нижнем регистре.</p><p><strong>Пример:</strong><br>Ввод:<br>   Admin_123   <br>Вывод:<br>admin_123</p>',
              'starter_code': '', 'status': None,
              'tests': [
                  {"input": ['   Admin_123   '], "expected": ['admin_123']},
                  {"input": ['  sPaCe_MaRiNe  '], "expected": ['space_marine']},
+                 {"input": ['ABC'], "expected": ['abc']},
+                 {"input": ['Вадим 120 '], "expected": ['вадим 120']},
              ]},
 
-            {'id': 2, 'lesson_id': 8, 'title': 'Пополнение инвентаря', 'points': 10, 'difficulty': 'easy',
-             'description': '<p>Изначально у вас есть список items = ["Меч", "Щит"]. Пользователь вводит две строки: сначала новый предмет, который нужно добавить в конец списка, затем предмет, который нужно добавить в начало. Прочитайте оба предмета, выполните соответствующие операции и выведите итоговый список.</p><p><strong>Формат ввода:</strong> Две строки (новые предметы).</p><p><strong>Формат вывода:</strong> Список объектов (например, ["Карта", "Меч", "Щит", "Зелье"]).</p>',
+            {'id': 2, 'lesson_id': 8, 'title': 'Пополнение инвентаря', 'points': 5, 'difficulty': 'easy',
+             'description': '<p>Изначально у вас есть список items = ["Меч", "Щит"]. Пользователь вводит две строки: сначала предмет, который нужно добавить в конец списка (append), затем предмет, который нужно добавить в начало (insert). Выполните эти операции и выведите итоговый список командой print(items).</p><p><strong>Формат ввода:</strong> Две строки (новые предметы).</p><p><strong>Формат вывода:</strong> Список так, как его печатает print().</p><p><strong>Пример:</strong><br>Ввод:<br>Зелье<br>Карта<br>Вывод:<br>[\'Карта\', \'Меч\', \'Щит\', \'Зелье\']</p>',
              'starter_code': '', 'status': None,
              'tests': [
                  {"input": ['Зелье', 'Карта'], "expected": ["['Карта', 'Меч', 'Щит', 'Зелье']"]},
+                 {"input": ['Лук', 'Стрелы'], "expected": ["['Стрелы', 'Меч', 'Щит', 'Лук']"]},
              ]},
 
-            {'id': 3, 'lesson_id': 8, 'title': 'Статистика оценок', 'points': 10, 'difficulty': 'easy',
-             'description': '<p>Пользователь вводит пять целых чисел, каждое с новой строки. Сначала считайте их в список. Затем найдите и выведите через пробел максимальный элемент, минимальный элемент и сумму всех элементов списка.</p><p><strong>Формат ввода:</strong> Пять целых чисел, каждое с новой строки.</p><p><strong>Формат вывода:</strong> Три числа через пробел (макс, мин, сумма).</p>',
+            {'id': 3, 'lesson_id': 8, 'title': 'Статистика оценок', 'points': 5, 'difficulty': 'easy',
+             'description': '<p>Пользователь вводит пять целых чисел, каждое с новой строки. Сначала считайте их в список. Затем найдите и выведите через пробел максимальный элемент, минимальный элемент и сумму всех элементов списка (max, min, sum).</p><p><strong>Формат ввода:</strong> Пять целых чисел, каждое с новой строки.</p><p><strong>Формат вывода:</strong> Три числа через пробел (макс, мин, сумма).</p><p><strong>Пример:</strong><br>Ввод:<br>85<br>92<br>78<br>90<br>88<br>Вывод:<br>92 78 433</p>',
              'starter_code': '', 'status': None,
              'tests': [
                  {"input": ['85', '92', '78', '90', '88'], "expected": ['92 78 433']},
+                 {"input": ['1', '1', '1', '1', '1'], "expected": ['1 1 5']},
+                 {"input": ['-5', '10', '0', '3', '-2'], "expected": ['10 -5 6']},
              ]},
 
-            {'id': 4, 'lesson_id': 8, 'title': 'Анализатор тегов', 'points': 11, 'difficulty': 'medium',
-             'description': '<p>Пользователь вводит две строки: сначала текст, затем искомое слово. Приведите текст и искомое слово к нижнему регистру. Разбейте текст на список слов и подсчитайте, сколько раз встречается искомое слово (без учёта регистра). Выведите это количество.</p><p><strong>Формат ввода:</strong> Первая строка — текст, вторая — искомое слово.</p><p><strong>Формат вывода:</strong> Одно целое число.</p>',
+            {'id': 4, 'lesson_id': 8, 'title': 'Анализатор тегов', 'points': 10, 'difficulty': 'medium',
+             'description': '<p>Пользователь вводит две строки: сначала текст, затем искомое слово. Приведите текст и искомое слово к нижнему регистру. Разбейте текст на список слов. Слова могут заканчиваться знаками препинания <b>. , ! ?</b> — уберите их у каждого слова с помощью <b>strip(".,!?")</b>. Подсчитайте, сколько раз встречается искомое слово, и выведите это количество.</p><p><strong>Формат ввода:</strong> Первая строка — текст, вторая — искомое слово.</p><p><strong>Формат вывода:</strong> Одно целое число.</p><p><strong>Пример:</strong><br>Ввод:<br>Python is great. I love python!<br>python<br>Вывод:<br>2</p>',
              'starter_code': '', 'status': None,
              'tests': [
                  {"input": ['Python is great. I love python!', 'python'], "expected": ['2']},
                  {"input": ['SQL sql Sql sQL', 'sql'], "expected": ['4']},
+                 {"input": ['Кот, кот? КОТ! котик и котлета.', 'кот'], "expected": ['3']},
+                 {"input": ['Здесь нет нужного слова', 'питон'], "expected": ['0']},
              ]},
 
-            {'id': 5, 'lesson_id': 8, 'title': 'Генератор ID документов', 'points': 11, 'difficulty': 'medium',
-             'description': '<p>Пользователь вводит целое число. Превратите его в строку, затем дополните слева нулями до длины 6 символов (zfill). Припишите в начало префикс "DOC" и выведите результат.</p><p><strong>Формат ввода:</strong> Одно целое число.</p><p><strong>Формат вывода:</strong> Строка формата DOC000000.</p>',
+            {'id': 5, 'lesson_id': 8, 'title': 'Генератор ID документов', 'points': 10, 'difficulty': 'medium',
+             'description': '<p>Пользователь вводит целое неотрицательное число (не больше 999999). Превратите его в строку, затем дополните слева нулями до длины 6 символов (zfill). Припишите в начало префикс "DOC" и выведите результат.</p><p><strong>Формат ввода:</strong> Одно целое число.</p><p><strong>Формат вывода:</strong> Строка формата DOC000000.</p><p><strong>Пример:</strong><br>Ввод:<br>42<br>Вывод:<br>DOC000042</p>',
              'starter_code': '', 'status': None,
              'tests': [
                  {"input": ['42'], "expected": ['DOC000042']},
                  {"input": ['1234'], "expected": ['DOC001234']},
+                 {"input": ['0'], "expected": ['DOC000000']},
+                 {"input": ['123456'], "expected": ['DOC123456']},
              ]},
 
-            {'id': 6, 'lesson_id': 8, 'title': 'Управление очередью', 'points': 11, 'difficulty': 'medium',
-             'description': '<p>Пользователь вводит строку с именами, разделёнными пробелами. Сначала преобразуйте её в список. Отсортируйте список по алфавиту. Удалите из списка последнего человека (pop). Выведите итоговый список имён.</p><p><strong>Формат ввода:</strong> Строка с именами через пробел.</p><p><strong>Формат вывода:</strong> Итоговый список имён.</p>',
+            {'id': 6, 'lesson_id': 8, 'title': 'Управление очередью', 'points': 10, 'difficulty': 'medium',
+             'description': '<p>Пользователь вводит строку с именами, разделёнными пробелами. Преобразуйте её в список. Отсортируйте список по алфавиту (sort). Удалите из списка последнего человека (pop). Выведите итоговый список командой print().</p><p><strong>Формат ввода:</strong> Строка с именами через пробел.</p><p><strong>Формат вывода:</strong> Список так, как его печатает print().</p><p><strong>Пример:</strong><br>Ввод:<br>Иванов Петров Сидоров<br>Вывод:<br>[\'Иванов\', \'Петров\']</p>',
              'starter_code': '', 'status': None,
              'tests': [
                  {"input": ['Иванов Петров Сидоров'], "expected": ["['Иванов', 'Петров']"]},
                  {"input": ['Z A B'], "expected": ["['A', 'B']"]},
+                 {"input": ['Вера Анна Глеб Борис'], "expected": ["['Анна', 'Борис', 'Вера']"]},
+                 {"input": ['Олег'], "expected": ['[]']},
              ]},
 
-            {'id': 7, 'lesson_id': 8, 'title': 'Поиск расширения файла', 'points': 12, 'difficulty': 'hard',
-             'description': '<p>Пользователь вводит имя файла (строку). Найдите позицию последней точки в строке. Если точка есть, выведите часть строки после неё (расширение). Если точки нет, выведите само имя файла целиком.</p><p><strong>Формат ввода:</strong> Имя файла (строка).</p><p><strong>Формат вывода:</strong> Строка расширения.</p>',
+            {'id': 7, 'lesson_id': 8, 'title': 'Поиск расширения файла', 'points': 15, 'difficulty': 'hard',
+             'description': '<p>Пользователь вводит имя файла (строку). Найдите позицию последней точки в строке методом <b>rfind(".")</b> — он работает как find(), но ищет с конца строки и возвращает -1, если ничего не нашёл. Если точка есть, выведите часть строки после неё (расширение). Если точки нет, выведите имя файла целиком.</p><p><strong>Формат ввода:</strong> Имя файла (строка).</p><p><strong>Формат вывода:</strong> Строка расширения.</p><p><strong>Пример 1:</strong><br>Ввод:<br>archive.tar.gz<br>Вывод:<br>gz</p><p><strong>Пример 2:</strong><br>Ввод:<br>config<br>Вывод:<br>config</p>',
              'starter_code': '', 'status': None,
              'tests': [
                  {"input": ['main.py'], "expected": ['py']},
                  {"input": ['archive.tar.gz'], "expected": ['gz']},
                  {"input": ['config'], "expected": ['config']},
+                 {"input": ['photo.JPEG'], "expected": ['JPEG']},
              ]},
 
-            {'id': 8, 'lesson_id': 8, 'title': 'CSV-сборщик', 'points': 12, 'difficulty': 'hard',
-             'description': '<p>У вас есть список из трёх строк: "192.168.1.1", "Linux", "Apache". Объедините все элементы списка в одну строку, вставляя между ними символ точки с запятой (";"). Полученную строку выведите на экран.</p><p><strong>Формат ввода:</strong> Отсутствует (исходный список уже задан).</p><p><strong>Формат вывода:</strong> Одна строка данных.</p>',
+            {'id': 8, 'lesson_id': 8, 'title': 'CSV-сборщик', 'points': 15, 'difficulty': 'hard',
+             'description': '<p>Администратор описывает сервер тремя строками: IP-адрес, операционная система и веб-сервер. Считайте их, сложите в список и объедините все элементы списка в одну строку методом join, вставляя между ними точку с запятой (";").</p><p><strong>Формат ввода:</strong> Три строки: IP-адрес, ОС, веб-сервер.</p><p><strong>Формат вывода:</strong> Одна строка с данными через ";".</p><p><strong>Пример:</strong><br>Ввод:<br>192.168.1.1<br>Linux<br>Apache<br>Вывод:<br>192.168.1.1;Linux;Apache</p>',
              'starter_code': '', 'status': None,
              'tests': [
-                 {"input": [], "expected": ['192.168.1.1;Linux;Apache']},
+                 {"input": ['192.168.1.1', 'Linux', 'Apache'], "expected": ['192.168.1.1;Linux;Apache']},
+                 {"input": ['10.0.0.5', 'Windows', 'IIS'], "expected": ['10.0.0.5;Windows;IIS']},
+                 {"input": ['127.0.0.1', 'macOS', 'nginx'], "expected": ['127.0.0.1;macOS;nginx']},
              ]},
 
-            {'id': 9, 'lesson_id': 8, 'title': 'Вадим Маликович и чистка базы', 'points': 15, 'difficulty': 'hard',
-             'description': '<p>Пользователь вводит строку, в которой имена разделены символом "решетка" (#). Разбейте эту строку по символу "#", получится список имён. Для каждого имени удалите лишние пробелы по краям, сделайте первую букву заглавной, а остальные строчными (title). Затем отсортируйте имена по алфавиту и выведите их через запятую с пробелом.</p><p><strong>Формат ввода:</strong> Строка с именами через "#".</p><p><strong>Формат вывода:</strong> Имена через запятую и пробел.</p>',
+            {'id': 9, 'lesson_id': 8, 'title': 'Вадим Маликович и чистка базы', 'points': 20, 'difficulty': 'hard',
+             'description': '<p>Пользователь вводит строку, в которой имена разделены символом "решётка" (#). Разбейте эту строку по символу "#", получится список имён. У каждого имени удалите лишние пробелы по краям (strip) и приведите его к виду «первая буква заглавная, остальные строчные» методом title(). Затем отсортируйте имена по алфавиту и выведите их через запятую с пробелом (join).</p><p><strong>Формат ввода:</strong> Строка с именами через "#".</p><p><strong>Формат вывода:</strong> Имена через запятую и пробел.</p><p><strong>Пример:</strong><br>Ввод:<br> вадим # анна # БОРИС <br>Вывод:<br>Анна, Борис, Вадим</p>',
              'starter_code': '', 'status': None,
              'tests': [
                  {"input": [' вадим # анна # БОРИС '], "expected": ['Анна, Борис, Вадим']},
                  {"input": ['python # flask # jinja'], "expected": ['Flask, Jinja, Python']},
+                 {"input": [' петр '], "expected": ['Петр']},
+                 {"input": ['яна#аня#ян'], "expected": ['Аня, Ян, Яна']},
              ]},
         ]
     return []
